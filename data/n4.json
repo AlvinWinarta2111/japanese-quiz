@@ -1,0 +1,9135 @@
+[
+  {
+    "id": "n4-0000",
+    "level": "N4",
+    "kanji": "踏む",
+    "hiragana": "ふむ",
+    "katakana": "フム",
+    "romaji": "fumu",
+    "meanings": [
+      "to step on",
+      "to tread on"
+    ],
+    "gloss": "to step on, to tread on",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0001",
+    "level": "N4",
+    "kanji": "～区",
+    "hiragana": "～く",
+    "katakana": "～ク",
+    "romaji": "~ku",
+    "meanings": [
+      "~ district",
+      "~ ward",
+      "~ borough"
+    ],
+    "gloss": "~ district, ~ ward, ~ borough",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0002",
+    "level": "N4",
+    "kanji": "すっと",
+    "hiragana": "すっと",
+    "katakana": "スット",
+    "romaji": "sutto",
+    "meanings": [
+      "straight",
+      "quickly"
+    ],
+    "gloss": "straight, quickly",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0003",
+    "level": "N4",
+    "kanji": "盗む",
+    "hiragana": "ぬすむ",
+    "katakana": "ヌスム",
+    "romaji": "nusumu",
+    "meanings": [
+      "to steal",
+      "to rob"
+    ],
+    "gloss": "to steal; to rob",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0004",
+    "level": "N4",
+    "kanji": "大抵",
+    "hiragana": "たいてい",
+    "katakana": "タイテイ",
+    "romaji": "taitei",
+    "meanings": [
+      "generally",
+      "usually"
+    ],
+    "gloss": "generally, usually",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0005",
+    "level": "N4",
+    "kanji": "とうとう",
+    "hiragana": "とうとう",
+    "katakana": "トウトウ",
+    "romaji": "toutou",
+    "meanings": [
+      "finally",
+      "at last"
+    ],
+    "gloss": "finally, at last",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0006",
+    "level": "N4",
+    "kanji": "ガソリン",
+    "hiragana": "がそりん",
+    "katakana": "ガソリン",
+    "romaji": "gasorin",
+    "meanings": [
+      "gasoline",
+      "petrol"
+    ],
+    "gloss": "gasoline, petrol",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0007",
+    "level": "N4",
+    "kanji": "鳴る",
+    "hiragana": "なる",
+    "katakana": "ナル",
+    "romaji": "naru",
+    "meanings": [
+      "to sound",
+      "to ring"
+    ],
+    "gloss": "to sound, to ring (v.i.)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0008",
+    "level": "N4",
+    "kanji": "しっかり",
+    "hiragana": "しっかり",
+    "katakana": "シッカリ",
+    "romaji": "shikkari",
+    "meanings": [
+      "firmly",
+      "steady"
+    ],
+    "gloss": "firmly, steady",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0009",
+    "level": "N4",
+    "kanji": "生きる",
+    "hiragana": "いきる",
+    "katakana": "イキル",
+    "romaji": "ikiru",
+    "meanings": [
+      "to live"
+    ],
+    "gloss": "to live",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0010",
+    "level": "N4",
+    "kanji": "苦い",
+    "hiragana": "にがい",
+    "katakana": "ニガイ",
+    "romaji": "nigai",
+    "meanings": [
+      "bitter"
+    ],
+    "gloss": "bitter",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0011",
+    "level": "N4",
+    "kanji": "沸く",
+    "hiragana": "わく",
+    "katakana": "ワク",
+    "romaji": "waku",
+    "meanings": [
+      "to boil",
+      "to grow hot"
+    ],
+    "gloss": "to boil, to grow hot",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0012",
+    "level": "N4",
+    "kanji": "意見",
+    "hiragana": "いけん",
+    "katakana": "イケン",
+    "romaji": "iken",
+    "meanings": [
+      "opinion",
+      "view",
+      "idea"
+    ],
+    "gloss": "opinion, view, idea",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0013",
+    "level": "N4",
+    "kanji": "やはり; やっぱり",
+    "hiragana": "やはり; やっぱり",
+    "katakana": "ヤハリ; ヤッパリ",
+    "romaji": "yahari; yappari",
+    "meanings": [
+      "as I thought",
+      "absolutely"
+    ],
+    "gloss": "as I thought, absolutely",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0014",
+    "level": "N4",
+    "kanji": "漫画",
+    "hiragana": "まんが",
+    "katakana": "マンガ",
+    "romaji": "manga",
+    "meanings": [
+      "comic",
+      "cartoon"
+    ],
+    "gloss": "comic (book), cartoon",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0015",
+    "level": "N4",
+    "kanji": "ステレオ",
+    "hiragana": "すてれお",
+    "katakana": "ステレオ",
+    "romaji": "sutereo",
+    "meanings": [
+      "stereo"
+    ],
+    "gloss": "stereo",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0016",
+    "level": "N4",
+    "kanji": "医学",
+    "hiragana": "いがく",
+    "katakana": "イガク",
+    "romaji": "igaku",
+    "meanings": [
+      "medical science"
+    ],
+    "gloss": "medical science",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0017",
+    "level": "N4",
+    "kanji": "テキスト",
+    "hiragana": "てきすと",
+    "katakana": "テキスト",
+    "romaji": "tekisuto",
+    "meanings": [
+      "text",
+      "text book"
+    ],
+    "gloss": "text; text book",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0018",
+    "level": "N4",
+    "kanji": "～月",
+    "hiragana": "～つき",
+    "katakana": "～ツキ",
+    "romaji": "~tsuki",
+    "meanings": [
+      "month"
+    ],
+    "gloss": "month",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0019",
+    "level": "N4",
+    "kanji": "折る",
+    "hiragana": "おる",
+    "katakana": "オル",
+    "romaji": "oru",
+    "meanings": [
+      "to snap",
+      "to break",
+      "to bend"
+    ],
+    "gloss": "to snap, to break; to bend",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0020",
+    "level": "N4",
+    "kanji": "～会",
+    "hiragana": "～かい",
+    "katakana": "～カイ",
+    "romaji": "~kai",
+    "meanings": [
+      "~ meeting"
+    ],
+    "gloss": "~ meeting",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0021",
+    "level": "N4",
+    "kanji": "うかがう",
+    "hiragana": "うかがう",
+    "katakana": "ウカガウ",
+    "romaji": "ukagau",
+    "meanings": [
+      "to ask"
+    ],
+    "gloss": "to ask",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0022",
+    "level": "N4",
+    "kanji": "聞こえる",
+    "hiragana": "きこえる",
+    "katakana": "キコエル",
+    "romaji": "kikoeru",
+    "meanings": [
+      "to be heard",
+      "to be audible"
+    ],
+    "gloss": "to be heard, to be audible",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0023",
+    "level": "N4",
+    "kanji": "僕",
+    "hiragana": "ぼく",
+    "katakana": "ボク",
+    "romaji": "boku",
+    "meanings": [
+      "I"
+    ],
+    "gloss": "I (used by men towards those of equal or lower status)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0024",
+    "level": "N4",
+    "kanji": "必ず",
+    "hiragana": "かならず",
+    "katakana": "カナラズ",
+    "romaji": "kanarazu",
+    "meanings": [
+      "surely",
+      "certainly"
+    ],
+    "gloss": "surely, certainly",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0025",
+    "level": "N4",
+    "kanji": "壊す",
+    "hiragana": "こわす",
+    "katakana": "コワス",
+    "romaji": "kowasu",
+    "meanings": [
+      "to break",
+      "to break down"
+    ],
+    "gloss": "to break, to break down",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0026",
+    "level": "N4",
+    "kanji": "怒る",
+    "hiragana": "おこる",
+    "katakana": "オコル",
+    "romaji": "okoru",
+    "meanings": [
+      "to get angry",
+      "to scold angrily"
+    ],
+    "gloss": "to get angry; to scold angrily",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0027",
+    "level": "N4",
+    "kanji": "床屋",
+    "hiragana": "とこや",
+    "katakana": "トコヤ",
+    "romaji": "tokoya",
+    "meanings": [
+      "barber's"
+    ],
+    "gloss": "barber's (shop)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0028",
+    "level": "N4",
+    "kanji": "オートバイ",
+    "hiragana": "おーとばい",
+    "katakana": "オートバイ",
+    "romaji": "ootobai",
+    "meanings": [
+      "motorcycle )"
+    ],
+    "gloss": "motorcycle (lit: auto-bi(ke))",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0029",
+    "level": "N4",
+    "kanji": "運動",
+    "hiragana": "うんどうする",
+    "katakana": "ウンドウスル",
+    "romaji": "undousuru",
+    "meanings": [
+      "exercise"
+    ],
+    "gloss": "exercise",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0030",
+    "level": "N4",
+    "kanji": "止む",
+    "hiragana": "やむ",
+    "katakana": "ヤム",
+    "romaji": "yamu",
+    "meanings": [
+      "to cease",
+      "to stop"
+    ],
+    "gloss": "to cease, to stop",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0031",
+    "level": "N4",
+    "kanji": "もし",
+    "hiragana": "もし",
+    "katakana": "モシ",
+    "romaji": "moshi",
+    "meanings": [
+      "if"
+    ],
+    "gloss": "if",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0032",
+    "level": "N4",
+    "kanji": "表",
+    "hiragana": "おもて",
+    "katakana": "オモテ",
+    "romaji": "omote",
+    "meanings": [
+      "surface",
+      "front",
+      "outside"
+    ],
+    "gloss": "surface; front; outside",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0033",
+    "level": "N4",
+    "kanji": "大学生",
+    "hiragana": "だいがくせい",
+    "katakana": "ダイガクセイ",
+    "romaji": "daigakusei",
+    "meanings": [
+      "college student",
+      "university student"
+    ],
+    "gloss": "college student, university student",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0034",
+    "level": "N4",
+    "kanji": "運転手",
+    "hiragana": "うんてんしゅ",
+    "katakana": "ウンテンシュ",
+    "romaji": "untenshu",
+    "meanings": [
+      "driver"
+    ],
+    "gloss": "driver (by occupation)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0035",
+    "level": "N4",
+    "kanji": "予習",
+    "hiragana": "よしゅう",
+    "katakana": "ヨシュウ",
+    "romaji": "yoshuu",
+    "meanings": [
+      "preparation of lessons"
+    ],
+    "gloss": "preparation of lessons (for class)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0036",
+    "level": "N4",
+    "kanji": "心配",
+    "hiragana": "しんぱいする",
+    "katakana": "シンパイスル",
+    "romaji": "shinpaisuru",
+    "meanings": [
+      "worry",
+      "concern"
+    ],
+    "gloss": "worry, concern",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0037",
+    "level": "N4",
+    "kanji": "別",
+    "hiragana": "べつ",
+    "katakana": "ベツ",
+    "romaji": "betsu",
+    "meanings": [
+      "distinction",
+      "different"
+    ],
+    "gloss": "distinction, different",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0038",
+    "level": "N4",
+    "kanji": "非常に",
+    "hiragana": "ひじょうに",
+    "katakana": "ヒジョウニ",
+    "romaji": "hijouni",
+    "meanings": [
+      "extremely",
+      "very"
+    ],
+    "gloss": "extremely; very",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0039",
+    "level": "N4",
+    "kanji": "お宅",
+    "hiragana": "おたく",
+    "katakana": "オタク",
+    "romaji": "otaku",
+    "meanings": [
+      "house",
+      "home -- polite word for 家  --"
+    ],
+    "gloss": "(someone else's) house; home -- polite word for 家 (いえ) --",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0040",
+    "level": "N4",
+    "kanji": "柔らかい",
+    "hiragana": "やわらかい",
+    "katakana": "ヤワラカイ",
+    "romaji": "yawarakai",
+    "meanings": [
+      "soft",
+      "tender"
+    ],
+    "gloss": "soft (in reference to texture), tender",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0041",
+    "level": "N4",
+    "kanji": "拾う",
+    "hiragana": "ひろう",
+    "katakana": "ヒロウ",
+    "romaji": "hirou",
+    "meanings": [
+      "to pick up",
+      "to find"
+    ],
+    "gloss": "to pick up (something), to find",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0042",
+    "level": "N4",
+    "kanji": "～ございます",
+    "hiragana": "～ございます",
+    "katakana": "～ゴザイマス",
+    "romaji": "~gozaimasu",
+    "meanings": [
+      "to be",
+      "to exist"
+    ],
+    "gloss": "to be (polite), to exist",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0043",
+    "level": "N4",
+    "kanji": "気",
+    "hiragana": "き",
+    "katakana": "キ",
+    "romaji": "ki",
+    "meanings": [
+      "spirit",
+      "mood"
+    ],
+    "gloss": "spirit, mood",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0044",
+    "level": "N4",
+    "kanji": "比べる",
+    "hiragana": "くらべる",
+    "katakana": "クラベル",
+    "romaji": "kuraberu",
+    "meanings": [
+      "to compare"
+    ],
+    "gloss": "to compare",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0045",
+    "level": "N4",
+    "kanji": "ほとんど",
+    "hiragana": "ほとんど",
+    "katakana": "ホトンド",
+    "romaji": "hotondo",
+    "meanings": [
+      "mostly",
+      "almost"
+    ],
+    "gloss": "mostly, almost",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0046",
+    "level": "N4",
+    "kanji": "つもり",
+    "hiragana": "つもり",
+    "katakana": "ツモリ",
+    "romaji": "tsumori",
+    "meanings": [
+      "intention",
+      "plan"
+    ],
+    "gloss": "intention, plan",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0047",
+    "level": "N4",
+    "kanji": "郊外",
+    "hiragana": "こうがい",
+    "katakana": "コウガイ",
+    "romaji": "kougai",
+    "meanings": [
+      "suburb",
+      "outskirts"
+    ],
+    "gloss": "suburb, outskirts",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0048",
+    "level": "N4",
+    "kanji": "だめ",
+    "hiragana": "だめ",
+    "katakana": "ダメ",
+    "romaji": "dame",
+    "meanings": [
+      "useless",
+      "no good",
+      "hopeless"
+    ],
+    "gloss": "useless, no good, hopeless",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0049",
+    "level": "N4",
+    "kanji": "売り場",
+    "hiragana": "うりば",
+    "katakana": "ウリバ",
+    "romaji": "uriba",
+    "meanings": [
+      "place where things are sold"
+    ],
+    "gloss": "place where things are sold",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0050",
+    "level": "N4",
+    "kanji": "正月",
+    "hiragana": "しょうがつ",
+    "katakana": "ショウガツ",
+    "romaji": "shougatsu",
+    "meanings": [
+      "New Year",
+      "New Year's Day"
+    ],
+    "gloss": "New Year, New Year's Day",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0051",
+    "level": "N4",
+    "kanji": "規則",
+    "hiragana": "きそく",
+    "katakana": "キソク",
+    "romaji": "kisoku",
+    "meanings": [
+      "rule",
+      "regulation"
+    ],
+    "gloss": "rule, regulation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0052",
+    "level": "N4",
+    "kanji": "うん",
+    "hiragana": "うん",
+    "katakana": "ウン",
+    "romaji": "un",
+    "meanings": [
+      "yes",
+      "all right"
+    ],
+    "gloss": "yes (informal), all right (ok)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0053",
+    "level": "N4",
+    "kanji": "発音",
+    "hiragana": "はつおん",
+    "katakana": "ハツオン",
+    "romaji": "hatsuon",
+    "meanings": [
+      "pronunciation"
+    ],
+    "gloss": "pronunciation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0054",
+    "level": "N4",
+    "kanji": "焼く",
+    "hiragana": "やく",
+    "katakana": "ヤク",
+    "romaji": "yaku",
+    "meanings": [
+      "to bake",
+      "to grill"
+    ],
+    "gloss": "to bake, to grill",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0055",
+    "level": "N4",
+    "kanji": "屋上",
+    "hiragana": "おくじょう",
+    "katakana": "オクジョウ",
+    "romaji": "okujou",
+    "meanings": [
+      "rooftop"
+    ],
+    "gloss": "rooftop",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0056",
+    "level": "N4",
+    "kanji": "失礼",
+    "hiragana": "しつれい",
+    "katakana": "シツレイ",
+    "romaji": "shitsurei",
+    "meanings": [
+      "discourtesy",
+      "impoliteness",
+      "Excuse me"
+    ],
+    "gloss": "discourtesy, impoliteness; Excuse me",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0057",
+    "level": "N4",
+    "kanji": "ごみ",
+    "hiragana": "ごみ",
+    "katakana": "ゴミ",
+    "romaji": "gomi",
+    "meanings": [
+      "trash",
+      "garbage"
+    ],
+    "gloss": "trash, garbage",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0058",
+    "level": "N4",
+    "kanji": "アフリカ",
+    "hiragana": "あふりか",
+    "katakana": "アフリカ",
+    "romaji": "afurika",
+    "meanings": [
+      "Africa"
+    ],
+    "gloss": "Africa",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0059",
+    "level": "N4",
+    "kanji": "点",
+    "hiragana": "てん",
+    "katakana": "テン",
+    "romaji": "ten",
+    "meanings": [
+      "mark",
+      "score",
+      "grade",
+      "point",
+      "dot"
+    ],
+    "gloss": "mark, score, grade; point, dot",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0060",
+    "level": "N4",
+    "kanji": "一生懸命",
+    "hiragana": "いっしょうけんめい",
+    "katakana": "イッショウケンメイ",
+    "romaji": "isshoukenmei",
+    "meanings": [
+      "very hard",
+      "with utmost effort"
+    ],
+    "gloss": "very hard (as in \"to work hard\"), with utmost effort",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0061",
+    "level": "N4",
+    "kanji": "今度",
+    "hiragana": "こんど",
+    "katakana": "コンド",
+    "romaji": "kondo",
+    "meanings": [
+      "now",
+      "this time",
+      "near future",
+      "one of these days",
+      "next time"
+    ],
+    "gloss": "now, this time, near future, one of these days, next time",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0062",
+    "level": "N4",
+    "kanji": "機会",
+    "hiragana": "きかい",
+    "katakana": "キカイ",
+    "romaji": "kikai",
+    "meanings": [
+      "chance",
+      "opportunity"
+    ],
+    "gloss": "chance, opportunity",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0063",
+    "level": "N4",
+    "kanji": "建てる",
+    "hiragana": "たてる",
+    "katakana": "タテル",
+    "romaji": "tateru",
+    "meanings": [
+      "to build"
+    ],
+    "gloss": "to build",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0064",
+    "level": "N4",
+    "kanji": "複雑",
+    "hiragana": "ふくざつ",
+    "katakana": "フクザツ",
+    "romaji": "fukuzatsu",
+    "meanings": [
+      "complexity",
+      "complication"
+    ],
+    "gloss": "complexity, complication",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0065",
+    "level": "N4",
+    "kanji": "彼",
+    "hiragana": "かれ",
+    "katakana": "カレ",
+    "romaji": "kare",
+    "meanings": [
+      "he",
+      "boyfriend"
+    ],
+    "gloss": "he, boyfriend",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0066",
+    "level": "N4",
+    "kanji": "いらっしゃる",
+    "hiragana": "いらっしゃる",
+    "katakana": "イラッシャル",
+    "romaji": "irassharu",
+    "meanings": [
+      "-- honorific expression for いく",
+      "くる",
+      "and いる --"
+    ],
+    "gloss": "-- honorific expression for いく, くる, and いる --",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0067",
+    "level": "N4",
+    "kanji": "布団",
+    "hiragana": "ふとん",
+    "katakana": "フトン",
+    "romaji": "futon",
+    "meanings": [
+      "futon"
+    ],
+    "gloss": "futon",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0068",
+    "level": "N4",
+    "kanji": "大事",
+    "hiragana": "だいじ",
+    "katakana": "ダイジ",
+    "romaji": "daiji",
+    "meanings": [
+      "important",
+      "valuable",
+      "serious matter"
+    ],
+    "gloss": "important, valuable, serious matter",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0069",
+    "level": "N4",
+    "kanji": "贈り物",
+    "hiragana": "おくりもの",
+    "katakana": "オクリモノ",
+    "romaji": "okurimono",
+    "meanings": [
+      "a gift",
+      "a present"
+    ],
+    "gloss": "a gift; a present",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0070",
+    "level": "N4",
+    "kanji": "泥棒",
+    "hiragana": "どろぼう",
+    "katakana": "ドロボウ",
+    "romaji": "dorobou",
+    "meanings": [
+      "thief",
+      "burglar"
+    ],
+    "gloss": "thief; burglar",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0071",
+    "level": "N4",
+    "kanji": "～製",
+    "hiragana": "～せい",
+    "katakana": "～セイ",
+    "romaji": "~sei",
+    "meanings": [
+      "made in ~"
+    ],
+    "gloss": "made in ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0072",
+    "level": "N4",
+    "kanji": "注意",
+    "hiragana": "ちゅうい",
+    "katakana": "チュウイ",
+    "romaji": "chuui",
+    "meanings": [
+      "caution",
+      "attention"
+    ],
+    "gloss": "caution, attention",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0073",
+    "level": "N4",
+    "kanji": "台風",
+    "hiragana": "たいふう",
+    "katakana": "タイフウ",
+    "romaji": "taifuu",
+    "meanings": [
+      "typhoon"
+    ],
+    "gloss": "typhoon",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0074",
+    "level": "N4",
+    "kanji": "日",
+    "hiragana": "ひ",
+    "katakana": "ヒ",
+    "romaji": "hi",
+    "meanings": [
+      "sun",
+      "sunshine",
+      "day"
+    ],
+    "gloss": "sun, sunshine, day",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0075",
+    "level": "N4",
+    "kanji": "～軒",
+    "hiragana": "～けん",
+    "katakana": "～ケン",
+    "romaji": "~ken",
+    "meanings": [
+      "counter for houses"
+    ],
+    "gloss": "counter for houses",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0076",
+    "level": "N4",
+    "kanji": "そう",
+    "hiragana": "そう",
+    "katakana": "ソウ",
+    "romaji": "sou",
+    "meanings": [
+      "really",
+      "so",
+      "yes",
+      "right"
+    ],
+    "gloss": "really, (is that) so; yes, right",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0077",
+    "level": "N4",
+    "kanji": "通る",
+    "hiragana": "とおる",
+    "katakana": "トオル",
+    "romaji": "tooru",
+    "meanings": [
+      "to pass",
+      "to go through"
+    ],
+    "gloss": "to pass (by), to go through",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0078",
+    "level": "N4",
+    "kanji": "過ぎる",
+    "hiragana": "すぎる",
+    "katakana": "スギル",
+    "romaji": "sugiru",
+    "meanings": [
+      "to exceed",
+      "to go beyond"
+    ],
+    "gloss": "to exceed, to go beyond",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0079",
+    "level": "N4",
+    "kanji": "レポート; リポート",
+    "hiragana": "れぽーと; りぽーと",
+    "katakana": "レポート; リポート",
+    "romaji": "repooto; ripooto",
+    "meanings": [
+      "report"
+    ],
+    "gloss": "report",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0080",
+    "level": "N4",
+    "kanji": "葉",
+    "hiragana": "は",
+    "katakana": "ハ",
+    "romaji": "ha",
+    "meanings": [
+      "leaf"
+    ],
+    "gloss": "leaf",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0081",
+    "level": "N4",
+    "kanji": "必要",
+    "hiragana": "ひつよう",
+    "katakana": "ヒツヨウ",
+    "romaji": "hitsuyou",
+    "meanings": [
+      "necessary"
+    ],
+    "gloss": "necessary",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0082",
+    "level": "N4",
+    "kanji": "課長",
+    "hiragana": "かちょう",
+    "katakana": "カチョウ",
+    "romaji": "kachou",
+    "meanings": [
+      "section manager"
+    ],
+    "gloss": "section manager",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0083",
+    "level": "N4",
+    "kanji": "地震",
+    "hiragana": "じしん",
+    "katakana": "ジシン",
+    "romaji": "jishin",
+    "meanings": [
+      "earthquake"
+    ],
+    "gloss": "earthquake",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0084",
+    "level": "N4",
+    "kanji": "すると",
+    "hiragana": "すると",
+    "katakana": "スルト",
+    "romaji": "suruto",
+    "meanings": [
+      "and",
+      "then"
+    ],
+    "gloss": "and, then",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0085",
+    "level": "N4",
+    "kanji": "止める",
+    "hiragana": "やめる",
+    "katakana": "ヤメル",
+    "romaji": "yameru",
+    "meanings": [
+      "to end",
+      "to stop"
+    ],
+    "gloss": "to end, to stop",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0086",
+    "level": "N4",
+    "kanji": "ガラス",
+    "hiragana": "がらす",
+    "katakana": "ガラス",
+    "romaji": "garasu",
+    "meanings": [
+      "glass",
+      "pane"
+    ],
+    "gloss": "glass, pane",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0087",
+    "level": "N4",
+    "kanji": "～学部",
+    "hiragana": "～がくぶ",
+    "katakana": "～ガクブ",
+    "romaji": "~gakubu",
+    "meanings": [
+      "department of a university"
+    ],
+    "gloss": "department of a university",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0088",
+    "level": "N4",
+    "kanji": "厳しい",
+    "hiragana": "きびしい",
+    "katakana": "キビシイ",
+    "romaji": "kibishii",
+    "meanings": [
+      "hard",
+      "rigorous",
+      "strict"
+    ],
+    "gloss": "hard; rigorous; strict",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0089",
+    "level": "N4",
+    "kanji": "エスカレーター",
+    "hiragana": "えすかれーたー",
+    "katakana": "エスカレーター",
+    "romaji": "esukareetaa",
+    "meanings": [
+      "escalator"
+    ],
+    "gloss": "escalator",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0090",
+    "level": "N4",
+    "kanji": "人口",
+    "hiragana": "じんこう",
+    "katakana": "ジンコウ",
+    "romaji": "jinkou",
+    "meanings": [
+      "population"
+    ],
+    "gloss": "population",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0091",
+    "level": "N4",
+    "kanji": "月",
+    "hiragana": "つき",
+    "katakana": "ツキ",
+    "romaji": "tsuki",
+    "meanings": [
+      "moon"
+    ],
+    "gloss": "moon",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0092",
+    "level": "N4",
+    "kanji": "絹",
+    "hiragana": "きぬ",
+    "katakana": "キヌ",
+    "romaji": "kinu",
+    "meanings": [
+      "silk"
+    ],
+    "gloss": "silk",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0093",
+    "level": "N4",
+    "kanji": "ちっとも",
+    "hiragana": "ちっとも",
+    "katakana": "チットモ",
+    "romaji": "chittomo",
+    "meanings": [
+      "not at all"
+    ],
+    "gloss": "not at all (neg. verb)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0094",
+    "level": "N4",
+    "kanji": "深い",
+    "hiragana": "ふかい",
+    "katakana": "フカイ",
+    "romaji": "fukai",
+    "meanings": [
+      "deep",
+      "profound"
+    ],
+    "gloss": "deep, profound",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0095",
+    "level": "N4",
+    "kanji": "壊れる",
+    "hiragana": "こわれる",
+    "katakana": "コワレル",
+    "romaji": "kowareru",
+    "meanings": [
+      "to be broken",
+      "to break"
+    ],
+    "gloss": "to be broken, to break",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0096",
+    "level": "N4",
+    "kanji": "揺れる",
+    "hiragana": "ゆれる",
+    "katakana": "ユレル",
+    "romaji": "yureru",
+    "meanings": [
+      "to shake",
+      "to sway"
+    ],
+    "gloss": "to shake, to sway",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0097",
+    "level": "N4",
+    "kanji": "落る",
+    "hiragana": "おちる",
+    "katakana": "オチル",
+    "romaji": "ochiru",
+    "meanings": [
+      "to fall",
+      "to drop"
+    ],
+    "gloss": "to fall, to drop",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0098",
+    "level": "N4",
+    "kanji": "できるだけ",
+    "hiragana": "できるだけ",
+    "katakana": "デキルダケ",
+    "romaji": "dekirudake",
+    "meanings": [
+      "if at all possible",
+      "as much as possible"
+    ],
+    "gloss": "if at all possible, as much as possible",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0099",
+    "level": "N4",
+    "kanji": "悲しい",
+    "hiragana": "かなしい",
+    "katakana": "カナシイ",
+    "romaji": "kanashii",
+    "meanings": [
+      "sad",
+      "sorrowful"
+    ],
+    "gloss": "sad, sorrowful",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0100",
+    "level": "N4",
+    "kanji": "中学校",
+    "hiragana": "ちゅうがっこう",
+    "katakana": "チュウガッコウ",
+    "romaji": "chuugakkou",
+    "meanings": [
+      "junior high school pupil"
+    ],
+    "gloss": "junior high school pupil",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0101",
+    "level": "N4",
+    "kanji": "ガス",
+    "hiragana": "がす",
+    "katakana": "ガス",
+    "romaji": "gasu",
+    "meanings": [
+      "gas"
+    ],
+    "gloss": "gas",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0102",
+    "level": "N4",
+    "kanji": "祈る",
+    "hiragana": "いのる",
+    "katakana": "イノル",
+    "romaji": "inoru",
+    "meanings": [
+      "to pray",
+      "to wish"
+    ],
+    "gloss": "to pray; to wish",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0103",
+    "level": "N4",
+    "kanji": "盛ん",
+    "hiragana": "さかん",
+    "katakana": "サカン",
+    "romaji": "sakan",
+    "meanings": [
+      "prosperous",
+      "active",
+      "thriving"
+    ],
+    "gloss": "prosperous, active, thriving",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0104",
+    "level": "N4",
+    "kanji": "アルバイト",
+    "hiragana": "あるばいと",
+    "katakana": "アルバイト",
+    "romaji": "arubaito",
+    "meanings": [
+      "part-time job"
+    ],
+    "gloss": "part-time job",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0105",
+    "level": "N4",
+    "kanji": "起こす",
+    "hiragana": "おこす",
+    "katakana": "オコス",
+    "romaji": "okosu",
+    "meanings": [
+      "to wake  up"
+    ],
+    "gloss": "to wake (someone) up",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0106",
+    "level": "N4",
+    "kanji": "致す",
+    "hiragana": "いたす",
+    "katakana": "イタス",
+    "romaji": "itasu",
+    "meanings": [
+      "-- extra-modest expression for する --"
+    ],
+    "gloss": "-- extra-modest expression for する --",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0107",
+    "level": "N4",
+    "kanji": "噛む",
+    "hiragana": "かむ",
+    "katakana": "カム",
+    "romaji": "kamu",
+    "meanings": [
+      "to bite",
+      "to chew"
+    ],
+    "gloss": "to bite, to chew",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0108",
+    "level": "N4",
+    "kanji": "赤ちゃん",
+    "hiragana": "あかちゃん",
+    "katakana": "アカチャン",
+    "romaji": "akachan",
+    "meanings": [
+      "baby",
+      "infant"
+    ],
+    "gloss": "baby, infant",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0109",
+    "level": "N4",
+    "kanji": "浅い",
+    "hiragana": "あさい",
+    "katakana": "アサイ",
+    "romaji": "asai",
+    "meanings": [
+      "shallow",
+      "superficial"
+    ],
+    "gloss": "shallow, superficial",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0110",
+    "level": "N4",
+    "kanji": "うそ",
+    "hiragana": "うそ",
+    "katakana": "ウソ",
+    "romaji": "uso",
+    "meanings": [
+      "lie"
+    ],
+    "gloss": "lie",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0111",
+    "level": "N4",
+    "kanji": "小説",
+    "hiragana": "しょうせつ",
+    "katakana": "ショウセツ",
+    "romaji": "shousetsu",
+    "meanings": [
+      "novel"
+    ],
+    "gloss": "novel",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0112",
+    "level": "N4",
+    "kanji": "親",
+    "hiragana": "おや",
+    "katakana": "オヤ",
+    "romaji": "oya",
+    "meanings": [
+      "a parent"
+    ],
+    "gloss": "a parent",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0113",
+    "level": "N4",
+    "kanji": "それに",
+    "hiragana": "それに",
+    "katakana": "ソレニ",
+    "romaji": "soreni",
+    "meanings": [
+      "moreover",
+      "besides"
+    ],
+    "gloss": "moreover; besides",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0114",
+    "level": "N4",
+    "kanji": "西洋",
+    "hiragana": "せいよう",
+    "katakana": "セイヨウ",
+    "romaji": "seiyou",
+    "meanings": [
+      "the West",
+      "Western countries"
+    ],
+    "gloss": "the West, Western countries",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0115",
+    "level": "N4",
+    "kanji": "思う",
+    "hiragana": "おもう",
+    "katakana": "オモウ",
+    "romaji": "omou",
+    "meanings": [
+      "to think",
+      "to feel"
+    ],
+    "gloss": "to think, to feel",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0116",
+    "level": "N4",
+    "kanji": "パート (タイム)",
+    "hiragana": "ぱーと (たいむ)",
+    "katakana": "パート (タイム)",
+    "romaji": "paato (taimu)",
+    "meanings": [
+      "part time"
+    ],
+    "gloss": "part time (esp. female part time employees)",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0117",
+    "level": "N4",
+    "kanji": "時代",
+    "hiragana": "じだい",
+    "katakana": "ジダイ",
+    "romaji": "jidai",
+    "meanings": [
+      "age",
+      "period",
+      "epoch",
+      "era"
+    ],
+    "gloss": "age, period, epoch, era",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0118",
+    "level": "N4",
+    "kanji": "申し上げる",
+    "hiragana": "もうしあげる",
+    "katakana": "モウシアゲル",
+    "romaji": "moushiageru",
+    "meanings": [
+      "to say",
+      "to tell"
+    ],
+    "gloss": "(humble)to say, to tell",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0119",
+    "level": "N4",
+    "kanji": "～式",
+    "hiragana": "～しき",
+    "katakana": "～シキ",
+    "romaji": "~shiki",
+    "meanings": [
+      "~ ceremony",
+      "~ style"
+    ],
+    "gloss": "~ ceremony; ~ style",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0120",
+    "level": "N4",
+    "kanji": "出席",
+    "hiragana": "しゅっせきする",
+    "katakana": "シュッセキスル",
+    "romaji": "shussekisuru",
+    "meanings": [
+      "attendance"
+    ],
+    "gloss": "attendance",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0121",
+    "level": "N4",
+    "kanji": "～家",
+    "hiragana": "～か",
+    "katakana": "～カ",
+    "romaji": "~ka",
+    "meanings": [
+      "person who is specialized in ~"
+    ],
+    "gloss": "person who is specialized in ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0122",
+    "level": "N4",
+    "kanji": "迎える",
+    "hiragana": "むかえる",
+    "katakana": "ムカエル",
+    "romaji": "mukaeru",
+    "meanings": [
+      "to welcome",
+      "to meet",
+      "to greet"
+    ],
+    "gloss": "to welcome; to meet; to greet",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0123",
+    "level": "N4",
+    "kanji": "触る",
+    "hiragana": "さわる",
+    "katakana": "サワル",
+    "romaji": "sawaru",
+    "meanings": [
+      "to touch",
+      "to feel"
+    ],
+    "gloss": "to touch, to feel",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0124",
+    "level": "N4",
+    "kanji": "建て",
+    "hiragana": "～だて",
+    "katakana": "～ダテ",
+    "romaji": "~date",
+    "meanings": [
+      "~ storied",
+      "separate housing"
+    ],
+    "gloss": "~ storied, separate housing",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0125",
+    "level": "N4",
+    "kanji": "社長",
+    "hiragana": "しゃちょう",
+    "katakana": "シャチョウ",
+    "romaji": "shachou",
+    "meanings": [
+      "president of a company"
+    ],
+    "gloss": "president of a company",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0126",
+    "level": "N4",
+    "kanji": "動物園",
+    "hiragana": "どうぶつえん",
+    "katakana": "ドウブツエン",
+    "romaji": "doubutsuen",
+    "meanings": [
+      "zoo"
+    ],
+    "gloss": "zoo",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0127",
+    "level": "N4",
+    "kanji": "捕まえる",
+    "hiragana": "つかまえる",
+    "katakana": "ツカマエル",
+    "romaji": "tsukamaeru",
+    "meanings": [
+      "to catch",
+      "to arrest"
+    ],
+    "gloss": "to catch, to arrest",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0128",
+    "level": "N4",
+    "kanji": "季節",
+    "hiragana": "きせつ",
+    "katakana": "キセツ",
+    "romaji": "kisetsu",
+    "meanings": [
+      "season"
+    ],
+    "gloss": "season (in reference to weather)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0129",
+    "level": "N4",
+    "kanji": "寄る",
+    "hiragana": "よる",
+    "katakana": "ヨル",
+    "romaji": "yoru",
+    "meanings": [
+      "to stop by"
+    ],
+    "gloss": "to stop by",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0130",
+    "level": "N4",
+    "kanji": "決まる",
+    "hiragana": "きまる",
+    "katakana": "キマル",
+    "romaji": "kimaru",
+    "meanings": [
+      "to be set",
+      "fixed"
+    ],
+    "gloss": "to be set; fixed (v.i.)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0131",
+    "level": "N4",
+    "kanji": "開く",
+    "hiragana": "ひらく",
+    "katakana": "ヒラク",
+    "romaji": "hiraku",
+    "meanings": [
+      "to open",
+      "to hold"
+    ],
+    "gloss": "to open; to hold (an event)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0132",
+    "level": "N4",
+    "kanji": "逃げる",
+    "hiragana": "にげる",
+    "katakana": "ニゲル",
+    "romaji": "nigeru",
+    "meanings": [
+      "to escape",
+      "to run away"
+    ],
+    "gloss": "to escape, to run away",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0133",
+    "level": "N4",
+    "kanji": "だから",
+    "hiragana": "だから",
+    "katakana": "ダカラ",
+    "romaji": "dakara",
+    "meanings": [
+      "so",
+      "therefore"
+    ],
+    "gloss": "so; therefore",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0134",
+    "level": "N4",
+    "kanji": "残念",
+    "hiragana": "ざんねん",
+    "katakana": "ザンネン",
+    "romaji": "zannen",
+    "meanings": [
+      "regret",
+      "regrettable"
+    ],
+    "gloss": "regret; regrettable",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0135",
+    "level": "N4",
+    "kanji": "畳",
+    "hiragana": "たたみ",
+    "katakana": "タタミ",
+    "romaji": "tatami",
+    "meanings": [
+      "tatami mat"
+    ],
+    "gloss": "tatami mat (Japanese straw mat)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0136",
+    "level": "N4",
+    "kanji": "丁寧",
+    "hiragana": "ていねい",
+    "katakana": "テイネイ",
+    "romaji": "teinei",
+    "meanings": [
+      "polite",
+      "courteous",
+      "careful"
+    ],
+    "gloss": "polite, courteous, careful",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0137",
+    "level": "N4",
+    "kanji": "地理",
+    "hiragana": "ちり",
+    "katakana": "チリ",
+    "romaji": "chiri",
+    "meanings": [
+      "geography"
+    ],
+    "gloss": "geography",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0138",
+    "level": "N4",
+    "kanji": "さっき",
+    "hiragana": "さっき",
+    "katakana": "サッキ",
+    "romaji": "sakki",
+    "meanings": [
+      "a little while ago"
+    ],
+    "gloss": "a little while ago",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0139",
+    "level": "N4",
+    "kanji": "怖い",
+    "hiragana": "こわい",
+    "katakana": "コワイ",
+    "romaji": "kowai",
+    "meanings": [
+      "scary",
+      "frightening"
+    ],
+    "gloss": "scary, frightening",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0140",
+    "level": "N4",
+    "kanji": "包む",
+    "hiragana": "つつむ",
+    "katakana": "ツツム",
+    "romaji": "tsutsumu",
+    "meanings": [
+      "to wrap",
+      "to cover"
+    ],
+    "gloss": "to wrap, to cover",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0141",
+    "level": "N4",
+    "kanji": "なるべく",
+    "hiragana": "なるべく",
+    "katakana": "ナルベク",
+    "romaji": "narubeku",
+    "meanings": [
+      "if possible",
+      "as much as possible"
+    ],
+    "gloss": "if possible, as much as possible",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0142",
+    "level": "N4",
+    "kanji": "無理",
+    "hiragana": "むり",
+    "katakana": "ムリ",
+    "romaji": "muri",
+    "meanings": [
+      "unreasonable",
+      "impossible"
+    ],
+    "gloss": "unreasonable, impossible",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0143",
+    "level": "N4",
+    "kanji": "サンドイッチ",
+    "hiragana": "さんどいっち",
+    "katakana": "サンドイッチ",
+    "romaji": "sandoitchi",
+    "meanings": [
+      "sandwich"
+    ],
+    "gloss": "sandwich",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0144",
+    "level": "N4",
+    "kanji": "会議室",
+    "hiragana": "かいぎしつ",
+    "katakana": "カイギシツ",
+    "romaji": "kaigishitsu",
+    "meanings": [
+      "conference room"
+    ],
+    "gloss": "conference room",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0145",
+    "level": "N4",
+    "kanji": "品物",
+    "hiragana": "しなもの",
+    "katakana": "シナモノ",
+    "romaji": "shinamono",
+    "meanings": [
+      "goods"
+    ],
+    "gloss": "goods",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0146",
+    "level": "N4",
+    "kanji": "人形",
+    "hiragana": "にんぎょう",
+    "katakana": "ニンギョウ",
+    "romaji": "ningyou",
+    "meanings": [
+      "doll",
+      "figure"
+    ],
+    "gloss": "doll, figure",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0147",
+    "level": "N4",
+    "kanji": "利用",
+    "hiragana": "りよう",
+    "katakana": "リヨウ",
+    "romaji": "riyou",
+    "meanings": [
+      "use",
+      "utilization"
+    ],
+    "gloss": "use, utilization",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0148",
+    "level": "N4",
+    "kanji": "飾る",
+    "hiragana": "かざる",
+    "katakana": "カザル",
+    "romaji": "kazaru",
+    "meanings": [
+      "to decorate",
+      "to adorn"
+    ],
+    "gloss": "to decorate, to adorn",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0149",
+    "level": "N4",
+    "kanji": "止める",
+    "hiragana": "とめる",
+    "katakana": "トメル",
+    "romaji": "tomeru",
+    "meanings": [
+      "to stop"
+    ],
+    "gloss": "to stop (something)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0150",
+    "level": "N4",
+    "kanji": "恥ずかしい",
+    "hiragana": "はずかしい",
+    "katakana": "ハズカシイ",
+    "romaji": "hazukashii",
+    "meanings": [
+      "ashamed",
+      "embarrassed"
+    ],
+    "gloss": "ashamed, embarrassed",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0151",
+    "level": "N4",
+    "kanji": "いくら～ても",
+    "hiragana": "いくら～ても",
+    "katakana": "イクラ～テモ",
+    "romaji": "ikura~temo",
+    "meanings": [
+      "however much one may ~"
+    ],
+    "gloss": "however much one may ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0152",
+    "level": "N4",
+    "kanji": "用事",
+    "hiragana": "ようじ",
+    "katakana": "ヨウジ",
+    "romaji": "youji",
+    "meanings": [
+      "business to take care of",
+      "tasks",
+      "errands"
+    ],
+    "gloss": "business to take care of; tasks; errands",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0153",
+    "level": "N4",
+    "kanji": "ビル",
+    "hiragana": "びる",
+    "katakana": "ビル",
+    "romaji": "biru",
+    "meanings": [
+      "building"
+    ],
+    "gloss": "(abbr.) building",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0154",
+    "level": "N4",
+    "kanji": "けんかする",
+    "hiragana": "けんかする",
+    "katakana": "ケンカスル",
+    "romaji": "kenkasuru",
+    "meanings": [
+      "quarrel"
+    ],
+    "gloss": "quarrel",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0155",
+    "level": "N4",
+    "kanji": "頑張る",
+    "hiragana": "がんばる",
+    "katakana": "ガンバル",
+    "romaji": "ganbaru",
+    "meanings": [
+      "to try one's best",
+      "to try hard",
+      "to persist"
+    ],
+    "gloss": "to try one's best, to try hard, to persist",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0156",
+    "level": "N4",
+    "kanji": "投げる",
+    "hiragana": "なげる",
+    "katakana": "ナゲル",
+    "romaji": "nageru",
+    "meanings": [
+      "to pitch",
+      "to cast away"
+    ],
+    "gloss": "to pitch, to cast away",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0157",
+    "level": "N4",
+    "kanji": "故障",
+    "hiragana": "こしょうする",
+    "katakana": "コショウスル",
+    "romaji": "koshousuru",
+    "meanings": [
+      "breakdown"
+    ],
+    "gloss": "breakdown",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0158",
+    "level": "N4",
+    "kanji": "力",
+    "hiragana": "ちから",
+    "katakana": "チカラ",
+    "romaji": "chikara",
+    "meanings": [
+      "strength",
+      "power"
+    ],
+    "gloss": "strength, power",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0159",
+    "level": "N4",
+    "kanji": "受ける",
+    "hiragana": "うける",
+    "katakana": "ウケル",
+    "romaji": "ukeru",
+    "meanings": [
+      "to take",
+      "to receive"
+    ],
+    "gloss": "to take (an examination, interview, etc.); to receive",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0160",
+    "level": "N4",
+    "kanji": "気分",
+    "hiragana": "きぶん",
+    "katakana": "キブン",
+    "romaji": "kibun",
+    "meanings": [
+      "feeling",
+      "mood"
+    ],
+    "gloss": "feeling, mood",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0161",
+    "level": "N4",
+    "kanji": "間違える",
+    "hiragana": "まちがえる",
+    "katakana": "マチガエル",
+    "romaji": "machigaeru",
+    "meanings": [
+      "to make a mistake"
+    ],
+    "gloss": "to make a mistake",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0162",
+    "level": "N4",
+    "kanji": "そんな",
+    "hiragana": "そんな",
+    "katakana": "ソンナ",
+    "romaji": "sonna",
+    "meanings": [
+      "such",
+      "like that",
+      "that sort of"
+    ],
+    "gloss": "such, like that, that sort of",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0163",
+    "level": "N4",
+    "kanji": "星",
+    "hiragana": "ほし",
+    "katakana": "ホシ",
+    "romaji": "hoshi",
+    "meanings": [
+      "star"
+    ],
+    "gloss": "star",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0164",
+    "level": "N4",
+    "kanji": "場合",
+    "hiragana": "ばあい",
+    "katakana": "バアイ",
+    "romaji": "baai",
+    "meanings": [
+      "case",
+      "situation"
+    ],
+    "gloss": "case, situation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0165",
+    "level": "N4",
+    "kanji": "やっと",
+    "hiragana": "やっと",
+    "katakana": "ヤット",
+    "romaji": "yatto",
+    "meanings": [
+      "at last",
+      "finally"
+    ],
+    "gloss": "at last, finally",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0166",
+    "level": "N4",
+    "kanji": "足りる",
+    "hiragana": "たりる",
+    "katakana": "タリル",
+    "romaji": "tariru",
+    "meanings": [
+      "to be sufficient",
+      "to be enough"
+    ],
+    "gloss": "to be sufficient; to be enough",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0167",
+    "level": "N4",
+    "kanji": "行う",
+    "hiragana": "おこなう",
+    "katakana": "オコナウ",
+    "romaji": "okonau",
+    "meanings": [
+      "to carry out",
+      "to conduct"
+    ],
+    "gloss": "to carry out; to conduct (typically used in written language)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0168",
+    "level": "N4",
+    "kanji": "ぶどう",
+    "hiragana": "ぶどう",
+    "katakana": "ブドウ",
+    "romaji": "budou",
+    "meanings": [
+      "grapes"
+    ],
+    "gloss": "grapes",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0169",
+    "level": "N4",
+    "kanji": "無くなる",
+    "hiragana": "なくなる",
+    "katakana": "ナクナル",
+    "romaji": "nakunaru",
+    "meanings": [
+      "to disappear",
+      "to get lost"
+    ],
+    "gloss": "to disappear, to get lost",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0170",
+    "level": "N4",
+    "kanji": "準備",
+    "hiragana": "じゅんびする",
+    "katakana": "ジュンビスル",
+    "romaji": "junbisuru",
+    "meanings": [
+      "prepare"
+    ],
+    "gloss": "prepare",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0171",
+    "level": "N4",
+    "kanji": "世界",
+    "hiragana": "せかい",
+    "katakana": "セカイ",
+    "romaji": "sekai",
+    "meanings": [
+      "world"
+    ],
+    "gloss": "world",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0172",
+    "level": "N4",
+    "kanji": "住所",
+    "hiragana": "じゅうしょ",
+    "katakana": "ジュウショ",
+    "romaji": "juusho",
+    "meanings": [
+      "address",
+      "place of residence"
+    ],
+    "gloss": "address; place of residence",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0173",
+    "level": "N4",
+    "kanji": "再来月",
+    "hiragana": "さらいげつ",
+    "katakana": "サライゲツ",
+    "romaji": "saraigetsu",
+    "meanings": [
+      "the month after next"
+    ],
+    "gloss": "the month after next",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0174",
+    "level": "N4",
+    "kanji": "林",
+    "hiragana": "はやし",
+    "katakana": "ハヤシ",
+    "romaji": "hayashi",
+    "meanings": [
+      "woods",
+      "forest"
+    ],
+    "gloss": "woods, forest",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0175",
+    "level": "N4",
+    "kanji": "倍",
+    "hiragana": "ばい",
+    "katakana": "バイ",
+    "romaji": "bai",
+    "meanings": [
+      "double"
+    ],
+    "gloss": "double",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0176",
+    "level": "N4",
+    "kanji": "痩せる",
+    "hiragana": "やせる",
+    "katakana": "ヤセル",
+    "romaji": "yaseru",
+    "meanings": [
+      "to lose weight"
+    ],
+    "gloss": "to lose weight",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0177",
+    "level": "N4",
+    "kanji": "線",
+    "hiragana": "せん",
+    "katakana": "セン",
+    "romaji": "sen",
+    "meanings": [
+      "line",
+      "wire"
+    ],
+    "gloss": "line, wire",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0178",
+    "level": "N4",
+    "kanji": "戦争",
+    "hiragana": "せんそう",
+    "katakana": "センソウ",
+    "romaji": "sensou",
+    "meanings": [
+      "war"
+    ],
+    "gloss": "war",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0179",
+    "level": "N4",
+    "kanji": "決める",
+    "hiragana": "きめる",
+    "katakana": "キメル",
+    "romaji": "kimeru",
+    "meanings": [
+      "to decide"
+    ],
+    "gloss": "to decide (v.t.)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0180",
+    "level": "N4",
+    "kanji": "調べる",
+    "hiragana": "しらべる",
+    "katakana": "シラベル",
+    "romaji": "shiraberu",
+    "meanings": [
+      "to check",
+      "to look up",
+      "to inquire",
+      "to search"
+    ],
+    "gloss": "to check; to look up; to inquire; to search",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0181",
+    "level": "N4",
+    "kanji": "寝坊",
+    "hiragana": "ねぼう",
+    "katakana": "ネボウ",
+    "romaji": "nebou",
+    "meanings": [
+      "sleeping in late"
+    ],
+    "gloss": "sleeping in late",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0182",
+    "level": "N4",
+    "kanji": "パパ",
+    "hiragana": "ぱぱ",
+    "katakana": "パパ",
+    "romaji": "papa",
+    "meanings": [
+      "papa",
+      "daddy"
+    ],
+    "gloss": "papa, daddy",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0183",
+    "level": "N4",
+    "kanji": "光る",
+    "hiragana": "ひかる",
+    "katakana": "ヒカル",
+    "romaji": "hikaru",
+    "meanings": [
+      "to shine",
+      "to glitter"
+    ],
+    "gloss": "to shine, to glitter",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0184",
+    "level": "N4",
+    "kanji": "夫",
+    "hiragana": "おっと",
+    "katakana": "オット",
+    "romaji": "otto",
+    "meanings": [
+      "husband"
+    ],
+    "gloss": "husband",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0185",
+    "level": "N4",
+    "kanji": "雲",
+    "hiragana": "くも",
+    "katakana": "クモ",
+    "romaji": "kumo",
+    "meanings": [
+      "cloud"
+    ],
+    "gloss": "cloud",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0186",
+    "level": "N4",
+    "kanji": "坂",
+    "hiragana": "さか",
+    "katakana": "サカ",
+    "romaji": "saka",
+    "meanings": [
+      "slope",
+      "hill"
+    ],
+    "gloss": "slope, hill",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0187",
+    "level": "N4",
+    "kanji": "～(て) しまう",
+    "hiragana": "～(て) しまう",
+    "katakana": "～(テ) シマウ",
+    "romaji": "~(te) shimau",
+    "meanings": [
+      "to end up ~"
+    ],
+    "gloss": "to end up ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0188",
+    "level": "N4",
+    "kanji": "飛行場",
+    "hiragana": "ひこうじょう",
+    "katakana": "ヒコウジョウ",
+    "romaji": "hikoujou",
+    "meanings": [
+      "airport"
+    ],
+    "gloss": "airport",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0189",
+    "level": "N4",
+    "kanji": "柔道",
+    "hiragana": "じゅうどう",
+    "katakana": "ジュウドウ",
+    "romaji": "juudou",
+    "meanings": [
+      "judo"
+    ],
+    "gloss": "judo",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0190",
+    "level": "N4",
+    "kanji": "決して",
+    "hiragana": "けっして",
+    "katakana": "ケッシテ",
+    "romaji": "kesshite",
+    "meanings": [
+      "never"
+    ],
+    "gloss": "never",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0191",
+    "level": "N4",
+    "kanji": "事務所",
+    "hiragana": "じむしょ",
+    "katakana": "ジムショ",
+    "romaji": "jimusho",
+    "meanings": [
+      "office"
+    ],
+    "gloss": "office",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0192",
+    "level": "N4",
+    "kanji": "連絡",
+    "hiragana": "れんらく",
+    "katakana": "レンラク",
+    "romaji": "renraku",
+    "meanings": [
+      "communication",
+      "contact",
+      "connection"
+    ],
+    "gloss": "communication, contact, connection",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0193",
+    "level": "N4",
+    "kanji": "小学校",
+    "hiragana": "しょうがっこう",
+    "katakana": "ショウガッコウ",
+    "romaji": "shougakkou",
+    "meanings": [
+      "elementary school"
+    ],
+    "gloss": "elementary school",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0194",
+    "level": "N4",
+    "kanji": "客",
+    "hiragana": "きゃく",
+    "katakana": "キャク",
+    "romaji": "kyaku",
+    "meanings": [
+      "guest",
+      "customer"
+    ],
+    "gloss": "guest, customer",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0195",
+    "level": "N4",
+    "kanji": "昔",
+    "hiragana": "むかし",
+    "katakana": "ムカシ",
+    "romaji": "mukashi",
+    "meanings": [
+      "old days",
+      "past"
+    ],
+    "gloss": "old days; past",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0196",
+    "level": "N4",
+    "kanji": "美しい",
+    "hiragana": "うつくしい",
+    "katakana": "ウツクシイ",
+    "romaji": "utsukushii",
+    "meanings": [
+      "beautiful",
+      "lovely"
+    ],
+    "gloss": "beautiful, lovely",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0197",
+    "level": "N4",
+    "kanji": "捨てる",
+    "hiragana": "すてる",
+    "katakana": "ステル",
+    "romaji": "suteru",
+    "meanings": [
+      "throw away",
+      "dump",
+      "discard"
+    ],
+    "gloss": "throw away (trash), dump, discard",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0198",
+    "level": "N4",
+    "kanji": "なさる",
+    "hiragana": "なさる",
+    "katakana": "ナサル",
+    "romaji": "nasaru",
+    "meanings": [
+      "-- honorific expression for する --"
+    ],
+    "gloss": "-- honorific expression for する --",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0199",
+    "level": "N4",
+    "kanji": "事",
+    "hiragana": "こと",
+    "katakana": "コト",
+    "romaji": "koto",
+    "meanings": [
+      "thing",
+      "matter",
+      "fact"
+    ],
+    "gloss": "thing(s), matter(s), fact",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0200",
+    "level": "N4",
+    "kanji": "どんどん",
+    "hiragana": "どんどん",
+    "katakana": "ドンドン",
+    "romaji": "dondon",
+    "meanings": [
+      "quickly and steadily",
+      "at a rapid pace"
+    ],
+    "gloss": "quickly and steadily; at a rapid pace",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0201",
+    "level": "N4",
+    "kanji": "試合",
+    "hiragana": "しあい",
+    "katakana": "シアイ",
+    "romaji": "shiai",
+    "meanings": [
+      "match",
+      "game",
+      "competition"
+    ],
+    "gloss": "match, game, competition",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0202",
+    "level": "N4",
+    "kanji": "適当",
+    "hiragana": "てきとう",
+    "katakana": "テキトウ",
+    "romaji": "tekitou",
+    "meanings": [
+      "fitness",
+      "suitability"
+    ],
+    "gloss": "fitness, suitability",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0203",
+    "level": "N4",
+    "kanji": "素晴らしい",
+    "hiragana": "すばらしい",
+    "katakana": "スバラシイ",
+    "romaji": "subarashii",
+    "meanings": [
+      "wonderful",
+      "terrific"
+    ],
+    "gloss": "wonderful; terrific",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0204",
+    "level": "N4",
+    "kanji": "美術館",
+    "hiragana": "びじゅつかん",
+    "katakana": "ビジュツカン",
+    "romaji": "bijutsukan",
+    "meanings": [
+      "art gallery",
+      "art museum"
+    ],
+    "gloss": "art gallery, art museum",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0205",
+    "level": "N4",
+    "kanji": "文法",
+    "hiragana": "ぶんぽう",
+    "katakana": "ブンポウ",
+    "romaji": "bunpou",
+    "meanings": [
+      "grammar"
+    ],
+    "gloss": "grammar",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0206",
+    "level": "N4",
+    "kanji": "終わり",
+    "hiragana": "おわり",
+    "katakana": "オワリ",
+    "romaji": "owari",
+    "meanings": [
+      "end"
+    ],
+    "gloss": "end",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0207",
+    "level": "N4",
+    "kanji": "壁",
+    "hiragana": "かべ",
+    "katakana": "カベ",
+    "romaji": "kabe",
+    "meanings": [
+      "wall"
+    ],
+    "gloss": "wall",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0208",
+    "level": "N4",
+    "kanji": "一度",
+    "hiragana": "いちど",
+    "katakana": "イチド",
+    "romaji": "ichido",
+    "meanings": [
+      "once",
+      "one time"
+    ],
+    "gloss": "once, one time",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0209",
+    "level": "N4",
+    "kanji": "お礼",
+    "hiragana": "おれい",
+    "katakana": "オレイ",
+    "romaji": "orei",
+    "meanings": [
+      "expression of gratitude",
+      "thanking",
+      "gift of appreciation",
+      "bow"
+    ],
+    "gloss": "expression of gratitude; thanking; gift of appreciation; bow",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0210",
+    "level": "N4",
+    "kanji": "親切",
+    "hiragana": "しんせつ",
+    "katakana": "シンセツ",
+    "romaji": "shinsetsu",
+    "meanings": [
+      "kindness"
+    ],
+    "gloss": "kindness",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0211",
+    "level": "N4",
+    "kanji": "知らせる",
+    "hiragana": "しらせる",
+    "katakana": "シラセル",
+    "romaji": "shiraseru",
+    "meanings": [
+      "to notify"
+    ],
+    "gloss": "to notify",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0212",
+    "level": "N4",
+    "kanji": "歯医者",
+    "hiragana": "はいしゃ",
+    "katakana": "ハイシャ",
+    "romaji": "haisha",
+    "meanings": [
+      "dentist"
+    ],
+    "gloss": "dentist",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0213",
+    "level": "N4",
+    "kanji": "熱心",
+    "hiragana": "ねっしん",
+    "katakana": "ネッシン",
+    "romaji": "nesshin",
+    "meanings": [
+      "enthusiasm"
+    ],
+    "gloss": "enthusiasm",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0214",
+    "level": "N4",
+    "kanji": "始める",
+    "hiragana": "はじめる",
+    "katakana": "ハジメル",
+    "romaji": "hajimeru",
+    "meanings": [
+      "to start",
+      "to begin"
+    ],
+    "gloss": "to start, to begin",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0215",
+    "level": "N4",
+    "kanji": "もらう",
+    "hiragana": "もらう",
+    "katakana": "モラウ",
+    "romaji": "morau",
+    "meanings": [
+      "to receive"
+    ],
+    "gloss": "to receive",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0216",
+    "level": "N4",
+    "kanji": "泣く",
+    "hiragana": "なく",
+    "katakana": "ナク",
+    "romaji": "naku",
+    "meanings": [
+      "to cry"
+    ],
+    "gloss": "to cry",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0217",
+    "level": "N4",
+    "kanji": "治る",
+    "hiragana": "なおる",
+    "katakana": "ナオル",
+    "romaji": "naoru",
+    "meanings": [
+      "to get better",
+      "to recover from illness"
+    ],
+    "gloss": "to get better; to recover from illness (v.i.)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0218",
+    "level": "N4",
+    "kanji": "熱",
+    "hiragana": "ねつ",
+    "katakana": "ネツ",
+    "romaji": "netsu",
+    "meanings": [
+      "fever",
+      "temperature"
+    ],
+    "gloss": "fever, temperature",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0219",
+    "level": "N4",
+    "kanji": "お祭り",
+    "hiragana": "おまつり",
+    "katakana": "オマツリ",
+    "romaji": "omatsuri",
+    "meanings": [
+      "festival"
+    ],
+    "gloss": "festival",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0220",
+    "level": "N4",
+    "kanji": "水道",
+    "hiragana": "すいどう",
+    "katakana": "スイドウ",
+    "romaji": "suidou",
+    "meanings": [
+      "water service",
+      "water line"
+    ],
+    "gloss": "water service, water line",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0221",
+    "level": "N4",
+    "kanji": "匂い",
+    "hiragana": "におい",
+    "katakana": "ニオイ",
+    "romaji": "nioi",
+    "meanings": [
+      "odor",
+      "smell"
+    ],
+    "gloss": "odor, smell",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0222",
+    "level": "N4",
+    "kanji": "ベル",
+    "hiragana": "べる",
+    "katakana": "ベル",
+    "romaji": "beru",
+    "meanings": [
+      "bell"
+    ],
+    "gloss": "bell",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0223",
+    "level": "N4",
+    "kanji": "赤ん坊",
+    "hiragana": "あかんぼう",
+    "katakana": "アカンボウ",
+    "romaji": "akanbou",
+    "meanings": [
+      "baby"
+    ],
+    "gloss": "baby",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0224",
+    "level": "N4",
+    "kanji": "おかしい",
+    "hiragana": "おかしい",
+    "katakana": "オカシイ",
+    "romaji": "okashii",
+    "meanings": [
+      "strange",
+      "odd",
+      "funny"
+    ],
+    "gloss": "strange; odd; funny",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0225",
+    "level": "N4",
+    "kanji": "事故",
+    "hiragana": "じこ",
+    "katakana": "ジコ",
+    "romaji": "jiko",
+    "meanings": [
+      "accident"
+    ],
+    "gloss": "accident",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0226",
+    "level": "N4",
+    "kanji": "変",
+    "hiragana": "へん",
+    "katakana": "ヘン",
+    "romaji": "hen",
+    "meanings": [
+      "strange",
+      "odd"
+    ],
+    "gloss": "strange, odd",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0227",
+    "level": "N4",
+    "kanji": "辞典",
+    "hiragana": "じてん",
+    "katakana": "ジテン",
+    "romaji": "jiten",
+    "meanings": [
+      "encyclopedia",
+      "reference book"
+    ],
+    "gloss": "encyclopedia, reference book",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0228",
+    "level": "N4",
+    "kanji": "残る",
+    "hiragana": "のこる",
+    "katakana": "ノコル",
+    "romaji": "nokoru",
+    "meanings": [
+      "to remain",
+      "to be left"
+    ],
+    "gloss": "to remain (v.i.), to be left",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0229",
+    "level": "N4",
+    "kanji": "立てる",
+    "hiragana": "たてる",
+    "katakana": "タテル",
+    "romaji": "tateru",
+    "meanings": [
+      "to stand  up",
+      "to erect"
+    ],
+    "gloss": "to stand (something) up, to erect (something)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0230",
+    "level": "N4",
+    "kanji": "くれる",
+    "hiragana": "くれる",
+    "katakana": "クレル",
+    "romaji": "kureru",
+    "meanings": [
+      "to give",
+      "to do for"
+    ],
+    "gloss": "to give, to do for",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0231",
+    "level": "N4",
+    "kanji": "～員",
+    "hiragana": "～いん",
+    "katakana": "～イン",
+    "romaji": "~in",
+    "meanings": [
+      "member of ~"
+    ],
+    "gloss": "member of ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0232",
+    "level": "N4",
+    "kanji": "原因",
+    "hiragana": "げんいん",
+    "katakana": "ゲンイン",
+    "romaji": "gen'in",
+    "meanings": [
+      "cause",
+      "origin",
+      "source"
+    ],
+    "gloss": "cause, origin, source",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0233",
+    "level": "N4",
+    "kanji": "驚く",
+    "hiragana": "おどろく",
+    "katakana": "オドロク",
+    "romaji": "odoroku",
+    "meanings": [
+      "to be surprised",
+      "to be astonished"
+    ],
+    "gloss": "to be surprised, to be astonished",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0234",
+    "level": "N4",
+    "kanji": "いただく",
+    "hiragana": "いただく",
+    "katakana": "イタダク",
+    "romaji": "itadaku",
+    "meanings": [
+      "-- extra-modest expression for たべる and のむ",
+      "humble expression for もらう --"
+    ],
+    "gloss": "-- extra-modest expression for たべる and のむ; humble expression for もらう --",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0235",
+    "level": "N4",
+    "kanji": "祖母",
+    "hiragana": "そぼ",
+    "katakana": "ソボ",
+    "romaji": "sobo",
+    "meanings": [
+      "grandmother"
+    ],
+    "gloss": "grandmother",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0236",
+    "level": "N4",
+    "kanji": "場所",
+    "hiragana": "ばしょ",
+    "katakana": "バショ",
+    "romaji": "basho",
+    "meanings": [
+      "place",
+      "location"
+    ],
+    "gloss": "place, location",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0237",
+    "level": "N4",
+    "kanji": "答",
+    "hiragana": "こたえ",
+    "katakana": "コタエ",
+    "romaji": "kotae",
+    "meanings": [
+      "answer",
+      "response"
+    ],
+    "gloss": "answer, response",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0238",
+    "level": "N4",
+    "kanji": "もちろん",
+    "hiragana": "もちろん",
+    "katakana": "モチロン",
+    "romaji": "mochiron",
+    "meanings": [
+      "certainly",
+      "of course"
+    ],
+    "gloss": "certainly, of course",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0239",
+    "level": "N4",
+    "kanji": "漬ける",
+    "hiragana": "つける",
+    "katakana": "ツケル",
+    "romaji": "tsukeru",
+    "meanings": [
+      "to soak",
+      "to moisten",
+      "to pickle"
+    ],
+    "gloss": "to soak, to moisten, to pickle",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0240",
+    "level": "N4",
+    "kanji": "受付",
+    "hiragana": "うけつけ",
+    "katakana": "ウケツケ",
+    "romaji": "uketsuke",
+    "meanings": [
+      "reception desk"
+    ],
+    "gloss": "reception(ist) desk",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0241",
+    "level": "N4",
+    "kanji": "内",
+    "hiragana": "うち",
+    "katakana": "ウチ",
+    "romaji": "uchi",
+    "meanings": [
+      "within",
+      "inside"
+    ],
+    "gloss": "within, inside",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0242",
+    "level": "N4",
+    "kanji": "スクリーン",
+    "hiragana": "すくりーん",
+    "katakana": "スクリーン",
+    "romaji": "sukuriin",
+    "meanings": [
+      "screen"
+    ],
+    "gloss": "screen",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0243",
+    "level": "N4",
+    "kanji": "増える",
+    "hiragana": "ふえる",
+    "katakana": "フエル",
+    "romaji": "fueru",
+    "meanings": [
+      "to increase",
+      "to multiply"
+    ],
+    "gloss": "to increase, to multiply",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0244",
+    "level": "N4",
+    "kanji": "または",
+    "hiragana": "または",
+    "katakana": "マタハ",
+    "romaji": "mataha",
+    "meanings": [
+      "or",
+      "otherwise"
+    ],
+    "gloss": "or, otherwise",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0245",
+    "level": "N4",
+    "kanji": "けがする",
+    "hiragana": "けがする",
+    "katakana": "ケガスル",
+    "romaji": "kegasuru",
+    "meanings": [
+      "injury",
+      "hurt"
+    ],
+    "gloss": "injury (to animate object), hurt",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0246",
+    "level": "N4",
+    "kanji": "以下",
+    "hiragana": "いか",
+    "katakana": "イカ",
+    "romaji": "ika",
+    "meanings": [
+      "less than",
+      "below"
+    ],
+    "gloss": "less than, below",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0247",
+    "level": "N4",
+    "kanji": "選ぶ",
+    "hiragana": "えらぶ",
+    "katakana": "エラブ",
+    "romaji": "erabu",
+    "meanings": [
+      "to choose",
+      "to select"
+    ],
+    "gloss": "to choose; to select",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0248",
+    "level": "N4",
+    "kanji": "～ばかり",
+    "hiragana": "～ばかり",
+    "katakana": "～バカリ",
+    "romaji": "~bakari",
+    "meanings": [
+      "just did ~",
+      "only"
+    ],
+    "gloss": "just did ~, only",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0249",
+    "level": "N4",
+    "kanji": "心",
+    "hiragana": "こころ",
+    "katakana": "ココロ",
+    "romaji": "kokoro",
+    "meanings": [
+      "heart",
+      "mind"
+    ],
+    "gloss": "heart, mind",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0250",
+    "level": "N4",
+    "kanji": "～だす",
+    "hiragana": "～だす",
+    "katakana": "～ダス",
+    "romaji": "~dasu",
+    "meanings": [
+      "to start doing ~"
+    ],
+    "gloss": "to start doing ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0251",
+    "level": "N4",
+    "kanji": "サラダ",
+    "hiragana": "さらだ",
+    "katakana": "サラダ",
+    "romaji": "sarada",
+    "meanings": [
+      "salad"
+    ],
+    "gloss": "salad",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0252",
+    "level": "N4",
+    "kanji": "届ける",
+    "hiragana": "とどける",
+    "katakana": "トドケル",
+    "romaji": "todokeru",
+    "meanings": [
+      "to deliver"
+    ],
+    "gloss": "to deliver (v.t.)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0253",
+    "level": "N4",
+    "kanji": "あいさつする",
+    "hiragana": "あいさつ",
+    "katakana": "アイサツ",
+    "romaji": "aisatsu",
+    "meanings": [
+      "greet"
+    ],
+    "gloss": "greet(ing)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0254",
+    "level": "N4",
+    "kanji": "景色",
+    "hiragana": "けしき",
+    "katakana": "ケシキ",
+    "romaji": "keshiki",
+    "meanings": [
+      "scenery",
+      "landscape"
+    ],
+    "gloss": "scenery, landscape",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0255",
+    "level": "N4",
+    "kanji": "確か",
+    "hiragana": "たしか",
+    "katakana": "タシカ",
+    "romaji": "tashika",
+    "meanings": [
+      "if I remember correctly",
+      "certain",
+      "definite"
+    ],
+    "gloss": "if I remember correctly; certain, definite",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0256",
+    "level": "N4",
+    "kanji": "ステーキ",
+    "hiragana": "すてーき",
+    "katakana": "ステーキ",
+    "romaji": "suteeki",
+    "meanings": [
+      "steak"
+    ],
+    "gloss": "steak",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0257",
+    "level": "N4",
+    "kanji": "食料品",
+    "hiragana": "しょくりょうひん",
+    "katakana": "ショクリョウヒン",
+    "romaji": "shokuryouhin",
+    "meanings": [
+      "foodstuff",
+      "groceries"
+    ],
+    "gloss": "foodstuff, groceries",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0258",
+    "level": "N4",
+    "kanji": "森",
+    "hiragana": "もり",
+    "katakana": "モリ",
+    "romaji": "mori",
+    "meanings": [
+      "forest"
+    ],
+    "gloss": "forest",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0259",
+    "level": "N4",
+    "kanji": "以内",
+    "hiragana": "いない",
+    "katakana": "イナイ",
+    "romaji": "inai",
+    "meanings": [
+      "within",
+      "less  than"
+    ],
+    "gloss": "within, less (no more) than",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0260",
+    "level": "N4",
+    "kanji": "予定",
+    "hiragana": "よてい",
+    "katakana": "ヨテイ",
+    "romaji": "yotei",
+    "meanings": [
+      "plans",
+      "arrangement",
+      "schedule"
+    ],
+    "gloss": "plans, arrangement, schedule",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0261",
+    "level": "N4",
+    "kanji": "オーバー",
+    "hiragana": "おーばー",
+    "katakana": "オーバー",
+    "romaji": "oobaa",
+    "meanings": [
+      "overcoat",
+      "over",
+      "exceeding",
+      "exaggeration"
+    ],
+    "gloss": "overcoat; over, exceeding, exaggeration",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0262",
+    "level": "N4",
+    "kanji": "乾く",
+    "hiragana": "かわく",
+    "katakana": "カワク",
+    "romaji": "kawaku",
+    "meanings": [
+      "to get dry"
+    ],
+    "gloss": "to get dry",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0263",
+    "level": "N4",
+    "kanji": "石",
+    "hiragana": "いし",
+    "katakana": "イシ",
+    "romaji": "ishi",
+    "meanings": [
+      "stone"
+    ],
+    "gloss": "stone",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0264",
+    "level": "N4",
+    "kanji": "思い出す",
+    "hiragana": "おもいだす",
+    "katakana": "オモイダス",
+    "romaji": "omoidasu",
+    "meanings": [
+      "to recall",
+      "to remember"
+    ],
+    "gloss": "to recall, to remember",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0265",
+    "level": "N4",
+    "kanji": "踊る",
+    "hiragana": "おどる",
+    "katakana": "オドル",
+    "romaji": "odoru",
+    "meanings": [
+      "to dance"
+    ],
+    "gloss": "to dance",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0266",
+    "level": "N4",
+    "kanji": "細かい",
+    "hiragana": "こまかい",
+    "katakana": "コマカイ",
+    "romaji": "komakai",
+    "meanings": [
+      "small",
+      "fine",
+      "minute"
+    ],
+    "gloss": "small; fine, minute",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0267",
+    "level": "N4",
+    "kanji": "塗る",
+    "hiragana": "ぬる",
+    "katakana": "ヌル",
+    "romaji": "nuru",
+    "meanings": [
+      "to paint",
+      "to plaster"
+    ],
+    "gloss": "to paint, to plaster",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0268",
+    "level": "N4",
+    "kanji": "ご主人",
+    "hiragana": "ごしゅじん",
+    "katakana": "ゴシュジン",
+    "romaji": "goshujin",
+    "meanings": [
+      "husband"
+    ],
+    "gloss": "(your, her) husband",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0269",
+    "level": "N4",
+    "kanji": "珍しい",
+    "hiragana": "めずらしい",
+    "katakana": "メズラシイ",
+    "romaji": "mezurashii",
+    "meanings": [
+      "unusual",
+      "rare"
+    ],
+    "gloss": "unusual, rare",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0270",
+    "level": "N4",
+    "kanji": "用",
+    "hiragana": "よう",
+    "katakana": "ヨウ",
+    "romaji": "you",
+    "meanings": [
+      "errand",
+      "task",
+      "business"
+    ],
+    "gloss": "errand, task, business (to take care of)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0271",
+    "level": "N4",
+    "kanji": "公務員",
+    "hiragana": "こうむいん",
+    "katakana": "コウムイン",
+    "romaji": "koumuin",
+    "meanings": [
+      "government worker",
+      "public servant"
+    ],
+    "gloss": "government worker, public servant",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0272",
+    "level": "N4",
+    "kanji": "お嬢さん",
+    "hiragana": "おじょうさん",
+    "katakana": "オジョウサン",
+    "romaji": "ojousan",
+    "meanings": [
+      "daughter"
+    ],
+    "gloss": "(someone's) daughter (polite)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0273",
+    "level": "N4",
+    "kanji": "用意",
+    "hiragana": "ようい",
+    "katakana": "ヨウイ",
+    "romaji": "youi",
+    "meanings": [
+      "preparation"
+    ],
+    "gloss": "preparation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0274",
+    "level": "N4",
+    "kanji": "探す",
+    "hiragana": "さがす",
+    "katakana": "サガス",
+    "romaji": "sagasu",
+    "meanings": [
+      "to search",
+      "to seek",
+      "to look for"
+    ],
+    "gloss": "to search, to seek, to look for",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0275",
+    "level": "N4",
+    "kanji": "形",
+    "hiragana": "かたち",
+    "katakana": "カタチ",
+    "romaji": "katachi",
+    "meanings": [
+      "shape"
+    ],
+    "gloss": "shape",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0276",
+    "level": "N4",
+    "kanji": "運転",
+    "hiragana": "うんてんする",
+    "katakana": "ウンテンスル",
+    "romaji": "untensuru",
+    "meanings": [
+      "driving"
+    ],
+    "gloss": "driving",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0277",
+    "level": "N4",
+    "kanji": "すっかり",
+    "hiragana": "すっかり",
+    "katakana": "スッカリ",
+    "romaji": "sukkari",
+    "meanings": [
+      "all",
+      "completely"
+    ],
+    "gloss": "all, completely",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0278",
+    "level": "N4",
+    "kanji": "アナウンサー",
+    "hiragana": "あなうんさー",
+    "katakana": "アナウンサー",
+    "romaji": "anaunsaa",
+    "meanings": [
+      "announcer"
+    ],
+    "gloss": "announcer",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0279",
+    "level": "N4",
+    "kanji": "お土産",
+    "hiragana": "おみやげ",
+    "katakana": "オミヤゲ",
+    "romaji": "omiyage",
+    "meanings": [
+      "souvenir"
+    ],
+    "gloss": "souvenir",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0280",
+    "level": "N4",
+    "kanji": "消しゴム",
+    "hiragana": "けしごむ",
+    "katakana": "ケシゴム",
+    "romaji": "keshigomu",
+    "meanings": [
+      "eraser"
+    ],
+    "gloss": "eraser",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0281",
+    "level": "N4",
+    "kanji": "旅館",
+    "hiragana": "りょかん",
+    "katakana": "リョカン",
+    "romaji": "ryokan",
+    "meanings": [
+      "a Japanese inn"
+    ],
+    "gloss": "a Japanese inn",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0282",
+    "level": "N4",
+    "kanji": "海岸",
+    "hiragana": "かいがん",
+    "katakana": "カイガン",
+    "romaji": "kaigan",
+    "meanings": [
+      "coast",
+      "seashore"
+    ],
+    "gloss": "coast, seashore",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0283",
+    "level": "N4",
+    "kanji": "寂しい",
+    "hiragana": "さびしい",
+    "katakana": "サビシイ",
+    "romaji": "sabishii",
+    "meanings": [
+      "lonely",
+      "lonesome"
+    ],
+    "gloss": "lonely, lonesome",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0284",
+    "level": "N4",
+    "kanji": "火",
+    "hiragana": "ひ",
+    "katakana": "ヒ",
+    "romaji": "hi",
+    "meanings": [
+      "fire"
+    ],
+    "gloss": "fire",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0285",
+    "level": "N4",
+    "kanji": "育てる",
+    "hiragana": "そだてる",
+    "katakana": "ソダテル",
+    "romaji": "sodateru",
+    "meanings": [
+      "to raise",
+      "to bring up"
+    ],
+    "gloss": "to raise (v.t.); to bring up",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0286",
+    "level": "N4",
+    "kanji": "味噌",
+    "hiragana": "みそ",
+    "katakana": "ミソ",
+    "romaji": "miso",
+    "meanings": [
+      "miso",
+      "bean paste"
+    ],
+    "gloss": "miso, bean paste",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0287",
+    "level": "N4",
+    "kanji": "お祝い",
+    "hiragana": "おいわい",
+    "katakana": "オイワイ",
+    "romaji": "oiwai",
+    "meanings": [
+      "congratulation",
+      "celebration"
+    ],
+    "gloss": "congratulation, celebration",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0288",
+    "level": "N4",
+    "kanji": "乗り物",
+    "hiragana": "のりもの",
+    "katakana": "ノリモノ",
+    "romaji": "norimono",
+    "meanings": [
+      "vehicle"
+    ],
+    "gloss": "vehicle",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0289",
+    "level": "N4",
+    "kanji": "案内",
+    "hiragana": "あんないする",
+    "katakana": "アンナイスル",
+    "romaji": "annaisuru",
+    "meanings": [
+      "information",
+      "guidance"
+    ],
+    "gloss": "information, guidance",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0290",
+    "level": "N4",
+    "kanji": "通う",
+    "hiragana": "かよう",
+    "katakana": "カヨウ",
+    "romaji": "kayou",
+    "meanings": [
+      "to go back and forth",
+      "to commute"
+    ],
+    "gloss": "to go back and forth; to commute",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0291",
+    "level": "N4",
+    "kanji": "連れる",
+    "hiragana": "つれる",
+    "katakana": "ツレル",
+    "romaji": "tsureru",
+    "meanings": [
+      "to lead",
+      "to take"
+    ],
+    "gloss": "to lead, to take (a person)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0292",
+    "level": "N4",
+    "kanji": "技術",
+    "hiragana": "ぎじゅつ",
+    "katakana": "ギジュツ",
+    "romaji": "gijutsu",
+    "meanings": [
+      "technique",
+      "technology",
+      "skill"
+    ],
+    "gloss": "technique, technology, skill",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0293",
+    "level": "N4",
+    "kanji": "小鳥",
+    "hiragana": "ことり",
+    "katakana": "コトリ",
+    "romaji": "kotori",
+    "meanings": [
+      "small bird"
+    ],
+    "gloss": "small bird",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0294",
+    "level": "N4",
+    "kanji": "下宿",
+    "hiragana": "げしゅく",
+    "katakana": "ゲシュク",
+    "romaji": "geshuku",
+    "meanings": [
+      "lodging",
+      "boarding house"
+    ],
+    "gloss": "lodging, boarding house",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0295",
+    "level": "N4",
+    "kanji": "ジャム",
+    "hiragana": "じゃむ",
+    "katakana": "ジャム",
+    "romaji": "jamu",
+    "meanings": [
+      "jam"
+    ],
+    "gloss": "jam",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0296",
+    "level": "N4",
+    "kanji": "招待",
+    "hiragana": "しょうたいする",
+    "katakana": "ショウタイスル",
+    "romaji": "shoutaisuru",
+    "meanings": [
+      "invitation"
+    ],
+    "gloss": "invitation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0297",
+    "level": "N4",
+    "kanji": "鏡",
+    "hiragana": "かがみ",
+    "katakana": "カガミ",
+    "romaji": "kagami",
+    "meanings": [
+      "mirror"
+    ],
+    "gloss": "mirror",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0298",
+    "level": "N4",
+    "kanji": "はず",
+    "hiragana": "はず",
+    "katakana": "ハズ",
+    "romaji": "hazu",
+    "meanings": [
+      "it should be so"
+    ],
+    "gloss": "it should be so",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0299",
+    "level": "N4",
+    "kanji": "法律",
+    "hiragana": "ほうりつ",
+    "katakana": "ホウリツ",
+    "romaji": "houritsu",
+    "meanings": [
+      "law"
+    ],
+    "gloss": "law",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0300",
+    "level": "N4",
+    "kanji": "進む",
+    "hiragana": "すすむ",
+    "katakana": "ススム",
+    "romaji": "susumu",
+    "meanings": [
+      "to advance",
+      "to proceed"
+    ],
+    "gloss": "to advance, to proceed",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0301",
+    "level": "N4",
+    "kanji": "楽む",
+    "hiragana": "たのしむ",
+    "katakana": "タノシム",
+    "romaji": "tanoshimu",
+    "meanings": [
+      "to enjoy"
+    ],
+    "gloss": "to enjoy",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0302",
+    "level": "N4",
+    "kanji": "貿易",
+    "hiragana": "ぼうえき",
+    "katakana": "ボウエキ",
+    "romaji": "boueki",
+    "meanings": [
+      "trade"
+    ],
+    "gloss": "trade",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0303",
+    "level": "N4",
+    "kanji": "反対",
+    "hiragana": "はんたい",
+    "katakana": "ハンタイ",
+    "romaji": "hantai",
+    "meanings": [
+      "oppose",
+      "opposition",
+      "resistance"
+    ],
+    "gloss": "oppose, opposition, resistance",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0304",
+    "level": "N4",
+    "kanji": "おる",
+    "hiragana": "おる",
+    "katakana": "オル",
+    "romaji": "oru",
+    "meanings": [
+      "-- extra-modest expression for いる --"
+    ],
+    "gloss": "-- extra-modest expression for いる --",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0305",
+    "level": "N4",
+    "kanji": "申す",
+    "hiragana": "もうす",
+    "katakana": "モウス",
+    "romaji": "mousu",
+    "meanings": [
+      "-- extra-modest  expression for 言う  --"
+    ],
+    "gloss": "-- extra-modest (humble) expression for 言う (いう) --",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0306",
+    "level": "N4",
+    "kanji": "試験",
+    "hiragana": "しけん",
+    "katakana": "シケン",
+    "romaji": "shiken",
+    "meanings": [
+      "an exam"
+    ],
+    "gloss": "an exam",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0307",
+    "level": "N4",
+    "kanji": "真面目",
+    "hiragana": "まじめ",
+    "katakana": "マジメ",
+    "romaji": "majime",
+    "meanings": [
+      "diligent",
+      "serious"
+    ],
+    "gloss": "diligent, serious",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0308",
+    "level": "N4",
+    "kanji": "ごらんになる",
+    "hiragana": "",
+    "katakana": "",
+    "romaji": "",
+    "meanings": [
+      "-- honorific expression for みる --"
+    ],
+    "gloss": "-- honorific expression for みる --",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0309",
+    "level": "N4",
+    "kanji": "店員",
+    "hiragana": "てんいん",
+    "katakana": "テンイン",
+    "romaji": "ten'in",
+    "meanings": [
+      "clerk",
+      "shop-employee"
+    ],
+    "gloss": "clerk; shop-employee",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0310",
+    "level": "N4",
+    "kanji": "泊まる",
+    "hiragana": "とまる",
+    "katakana": "トマル",
+    "romaji": "tomaru",
+    "meanings": [
+      "to stay"
+    ],
+    "gloss": "to stay (over night) (v.i.)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0311",
+    "level": "N4",
+    "kanji": "よろしい",
+    "hiragana": "よろしい",
+    "katakana": "ヨロシイ",
+    "romaji": "yoroshii",
+    "meanings": [
+      "good",
+      "OK",
+      "all right"
+    ],
+    "gloss": "(hon.) good, OK, all right",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0312",
+    "level": "N4",
+    "kanji": "今夜",
+    "hiragana": "こんや",
+    "katakana": "コンヤ",
+    "romaji": "konya",
+    "meanings": [
+      "this evening",
+      "tonight"
+    ],
+    "gloss": "this evening, tonight",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0313",
+    "level": "N4",
+    "kanji": "おつり",
+    "hiragana": "おつり",
+    "katakana": "オツリ",
+    "romaji": "otsuri",
+    "meanings": [
+      "change",
+      "balance of money returned to the purchaser"
+    ],
+    "gloss": "change; balance of money returned to the purchaser",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0314",
+    "level": "N4",
+    "kanji": "チェックする",
+    "hiragana": "ちぇっくする",
+    "katakana": "チェックスル",
+    "romaji": "chekkusuru",
+    "meanings": [
+      "check"
+    ],
+    "gloss": "check",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0315",
+    "level": "N4",
+    "kanji": "会話",
+    "hiragana": "かいわ",
+    "katakana": "カイワ",
+    "romaji": "kaiwa",
+    "meanings": [
+      "conversation"
+    ],
+    "gloss": "conversation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0316",
+    "level": "N4",
+    "kanji": "空気",
+    "hiragana": "くうき",
+    "katakana": "クウキ",
+    "romaji": "kuuki",
+    "meanings": [
+      "air",
+      "atmosphere"
+    ],
+    "gloss": "air, atmosphere",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0317",
+    "level": "N4",
+    "kanji": "交通",
+    "hiragana": "こうつう",
+    "katakana": "コウツウ",
+    "romaji": "koutsuu",
+    "meanings": [
+      "traffic",
+      "transportation"
+    ],
+    "gloss": "traffic, transportation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0318",
+    "level": "N4",
+    "kanji": "ワープロ",
+    "hiragana": "わーぷろ",
+    "katakana": "ワープロ",
+    "romaji": "waapuro",
+    "meanings": [
+      "word processor"
+    ],
+    "gloss": "word processor",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0319",
+    "level": "N4",
+    "kanji": "喜ぶ",
+    "hiragana": "よろこぶ",
+    "katakana": "ヨロコブ",
+    "romaji": "yorokobu",
+    "meanings": [
+      "to rejoice",
+      "to be delighted",
+      "to be glad"
+    ],
+    "gloss": "to rejoice, to be delighted, to be glad",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0320",
+    "level": "N4",
+    "kanji": "急行",
+    "hiragana": "きゅうこう",
+    "katakana": "キュウコウ",
+    "romaji": "kyuukou",
+    "meanings": [
+      "express train or bus"
+    ],
+    "gloss": "express train or bus",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0321",
+    "level": "N4",
+    "kanji": "皆",
+    "hiragana": "みな",
+    "katakana": "ミナ",
+    "romaji": "mina",
+    "meanings": [
+      "everyone"
+    ],
+    "gloss": "everyone",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0322",
+    "level": "N4",
+    "kanji": "味",
+    "hiragana": "あじ",
+    "katakana": "アジ",
+    "romaji": "aji",
+    "meanings": [
+      "flavor",
+      "taste"
+    ],
+    "gloss": "flavor, taste",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0323",
+    "level": "N4",
+    "kanji": "空港",
+    "hiragana": "くうこう",
+    "katakana": "クウコウ",
+    "romaji": "kuukou",
+    "meanings": [
+      "airport"
+    ],
+    "gloss": "airport",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0324",
+    "level": "N4",
+    "kanji": "手袋",
+    "hiragana": "てぶくろ",
+    "katakana": "テブクロ",
+    "romaji": "tebukuro",
+    "meanings": [
+      "glove"
+    ],
+    "gloss": "glove(s)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0325",
+    "level": "N4",
+    "kanji": "校長",
+    "hiragana": "こうちょう",
+    "katakana": "コウチョウ",
+    "romaji": "kouchou",
+    "meanings": [
+      "principal",
+      "headmaster"
+    ],
+    "gloss": "principal, headmaster",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0326",
+    "level": "N4",
+    "kanji": "ごちそう",
+    "hiragana": "ごちそう",
+    "katakana": "ゴチソウ",
+    "romaji": "gochisou",
+    "meanings": [
+      "feast",
+      "treating"
+    ],
+    "gloss": "feast, treating (someone)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0327",
+    "level": "N4",
+    "kanji": "踊り",
+    "hiragana": "おどり",
+    "katakana": "オドリ",
+    "romaji": "odori",
+    "meanings": [
+      "dance"
+    ],
+    "gloss": "dance",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0328",
+    "level": "N4",
+    "kanji": "興味",
+    "hiragana": "きょうみ",
+    "katakana": "キョウミ",
+    "romaji": "kyoumi",
+    "meanings": [
+      "interest"
+    ],
+    "gloss": "interest (in something)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0329",
+    "level": "N4",
+    "kanji": "引っ越す",
+    "hiragana": "ひっこす",
+    "katakana": "ヒッコス",
+    "romaji": "hikkosu",
+    "meanings": [
+      "to move to a new place of residence"
+    ],
+    "gloss": "to move to a new place of residence",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0330",
+    "level": "N4",
+    "kanji": "冷房",
+    "hiragana": "れいぼう",
+    "katakana": "レイボウ",
+    "romaji": "reibou",
+    "meanings": [
+      "cooling",
+      "air conditioning"
+    ],
+    "gloss": "cooling, air conditioning",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0331",
+    "level": "N4",
+    "kanji": "都合",
+    "hiragana": "つごう",
+    "katakana": "ツゴウ",
+    "romaji": "tsugou",
+    "meanings": [
+      "circumstances",
+      "convenience"
+    ],
+    "gloss": "circumstances, convenience",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0332",
+    "level": "N4",
+    "kanji": "遠慮",
+    "hiragana": "えんりょする",
+    "katakana": "エンリョスル",
+    "romaji": "enryosuru",
+    "meanings": [
+      "restraint",
+      "reserve",
+      "hesitate"
+    ],
+    "gloss": "restraint, reserve, hesitate",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0333",
+    "level": "N4",
+    "kanji": "亡くなる",
+    "hiragana": "なくなる",
+    "katakana": "ナクナル",
+    "romaji": "nakunaru",
+    "meanings": [
+      "to pass away"
+    ],
+    "gloss": "to pass away",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0334",
+    "level": "N4",
+    "kanji": "科学",
+    "hiragana": "かがく",
+    "katakana": "カガク",
+    "romaji": "kagaku",
+    "meanings": [
+      "science"
+    ],
+    "gloss": "science",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0335",
+    "level": "N4",
+    "kanji": "はっきり",
+    "hiragana": "はっきり",
+    "katakana": "ハッキリ",
+    "romaji": "hakkiri",
+    "meanings": [
+      "clearly",
+      "distinctly"
+    ],
+    "gloss": "clearly, distinctly",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0336",
+    "level": "N4",
+    "kanji": "差し上げる",
+    "hiragana": "さしあげる",
+    "katakana": "サシアゲル",
+    "romaji": "sashiageru",
+    "meanings": [
+      "-- humble expression for あげる --"
+    ],
+    "gloss": "-- humble expression for あげる --",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0337",
+    "level": "N4",
+    "kanji": "気持ち",
+    "hiragana": "きもち",
+    "katakana": "キモチ",
+    "romaji": "kimochi",
+    "meanings": [
+      "feeling",
+      "sensation",
+      "mood"
+    ],
+    "gloss": "feeling, sensation, mood",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0338",
+    "level": "N4",
+    "kanji": "祖父",
+    "hiragana": "そふ",
+    "katakana": "ソフ",
+    "romaji": "sofu",
+    "meanings": [
+      "grandfather"
+    ],
+    "gloss": "grandfather",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0339",
+    "level": "N4",
+    "kanji": "港",
+    "hiragana": "みなと",
+    "katakana": "ミナト",
+    "romaji": "minato",
+    "meanings": [
+      "harbor",
+      "port"
+    ],
+    "gloss": "harbor, port",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0340",
+    "level": "N4",
+    "kanji": "予約",
+    "hiragana": "よやく",
+    "katakana": "ヨヤク",
+    "romaji": "yoyaku",
+    "meanings": [
+      "reservation"
+    ],
+    "gloss": "reservation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0341",
+    "level": "N4",
+    "kanji": "凄い",
+    "hiragana": "すごい",
+    "katakana": "スゴイ",
+    "romaji": "sugoi",
+    "meanings": [
+      "terrific",
+      "great"
+    ],
+    "gloss": "terrific, great",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0342",
+    "level": "N4",
+    "kanji": "入学",
+    "hiragana": "にゅうがくする",
+    "katakana": "ニュウガクスル",
+    "romaji": "nyuugakusuru",
+    "meanings": [
+      "entry to school or university"
+    ],
+    "gloss": "entry to school or university",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0343",
+    "level": "N4",
+    "kanji": "片付ける",
+    "hiragana": "かたづける",
+    "katakana": "カタヅケル",
+    "romaji": "katazukeru",
+    "meanings": [
+      "to  tidy up",
+      "to put away"
+    ],
+    "gloss": "to (clean) tidy up (v.t.), to put away",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0344",
+    "level": "N4",
+    "kanji": "写す",
+    "hiragana": "うつす",
+    "katakana": "ウツス",
+    "romaji": "utsusu",
+    "meanings": [
+      "to copy",
+      "to photograph"
+    ],
+    "gloss": "to copy (v.t.); to photograph",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0345",
+    "level": "N4",
+    "kanji": "パソコン",
+    "hiragana": "ぱそこん",
+    "katakana": "パソコン",
+    "romaji": "pasokon",
+    "meanings": [
+      "computer"
+    ],
+    "gloss": "(personal) computer",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0346",
+    "level": "N4",
+    "kanji": "部長",
+    "hiragana": "ぶちょう",
+    "katakana": "ブチョウ",
+    "romaji": "buchou",
+    "meanings": [
+      "department  manager"
+    ],
+    "gloss": "department (division) manager",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0347",
+    "level": "N4",
+    "kanji": "火事",
+    "hiragana": "かじ",
+    "katakana": "カジ",
+    "romaji": "kaji",
+    "meanings": [
+      "fire"
+    ],
+    "gloss": "fire",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0348",
+    "level": "N4",
+    "kanji": "足す",
+    "hiragana": "たす",
+    "katakana": "タス",
+    "romaji": "tasu",
+    "meanings": [
+      "to add"
+    ],
+    "gloss": "to add (numbers)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0349",
+    "level": "N4",
+    "kanji": "教会",
+    "hiragana": "きょうかい",
+    "katakana": "キョウカイ",
+    "romaji": "kyoukai",
+    "meanings": [
+      "church"
+    ],
+    "gloss": "church",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0350",
+    "level": "N4",
+    "kanji": "彼ら",
+    "hiragana": "かれら",
+    "katakana": "カレラ",
+    "romaji": "karera",
+    "meanings": [
+      "they"
+    ],
+    "gloss": "they (usually male)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0351",
+    "level": "N4",
+    "kanji": "いっぱい",
+    "hiragana": "いっぱい",
+    "katakana": "イッパイ",
+    "romaji": "ippai",
+    "meanings": [
+      "full",
+      "to the utmost"
+    ],
+    "gloss": "full, to the utmost",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0352",
+    "level": "N4",
+    "kanji": "アメリカ",
+    "hiragana": "あめりか",
+    "katakana": "アメリカ",
+    "romaji": "amerika",
+    "meanings": [
+      "America",
+      "U.S.A."
+    ],
+    "gloss": "America, U.S.A.",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0353",
+    "level": "N4",
+    "kanji": "男性",
+    "hiragana": "だんせい",
+    "katakana": "ダンセイ",
+    "romaji": "dansei",
+    "meanings": [
+      "man",
+      "male"
+    ],
+    "gloss": "man; male",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0354",
+    "level": "N4",
+    "kanji": "理由",
+    "hiragana": "りゆう",
+    "katakana": "リユウ",
+    "romaji": "riyuu",
+    "meanings": [
+      "reason"
+    ],
+    "gloss": "reason",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0355",
+    "level": "N4",
+    "kanji": "生産",
+    "hiragana": "せいさんする",
+    "katakana": "セイサンスル",
+    "romaji": "seisansuru",
+    "meanings": [
+      "production",
+      "to produce"
+    ],
+    "gloss": "production; to produce",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0356",
+    "level": "N4",
+    "kanji": "着物",
+    "hiragana": "きもの",
+    "katakana": "キモノ",
+    "romaji": "kimono",
+    "meanings": [
+      "kimono",
+      "Japanese traditional dress"
+    ],
+    "gloss": "kimono; Japanese traditional dress",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0357",
+    "level": "N4",
+    "kanji": "おもちゃ",
+    "hiragana": "おもちゃ",
+    "katakana": "オモチャ",
+    "romaji": "omocha",
+    "meanings": [
+      "a toy"
+    ],
+    "gloss": "a toy",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0358",
+    "level": "N4",
+    "kanji": "暮れる",
+    "hiragana": "くれる",
+    "katakana": "クレル",
+    "romaji": "kureru",
+    "meanings": [
+      "to get dark",
+      "to come to an end"
+    ],
+    "gloss": "to get dark, to come to an end",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0359",
+    "level": "N4",
+    "kanji": "釣る",
+    "hiragana": "つる",
+    "katakana": "ツル",
+    "romaji": "tsuru",
+    "meanings": [
+      "to fish"
+    ],
+    "gloss": "to fish",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0360",
+    "level": "N4",
+    "kanji": "～ちゃん",
+    "hiragana": "～ちゃん",
+    "katakana": "～チャン",
+    "romaji": "~chan",
+    "meanings": [
+      "suffix for familiar  person"
+    ],
+    "gloss": "suffix for familiar (female) person",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0361",
+    "level": "N4",
+    "kanji": "打つ",
+    "hiragana": "うつ",
+    "katakana": "ウツ",
+    "romaji": "utsu",
+    "meanings": [
+      "to hit",
+      "to strike"
+    ],
+    "gloss": "to hit, to strike",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0362",
+    "level": "N4",
+    "kanji": "あんな",
+    "hiragana": "あんな",
+    "katakana": "アンナ",
+    "romaji": "anna",
+    "meanings": [
+      "such",
+      "like that"
+    ],
+    "gloss": "such, like that",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0363",
+    "level": "N4",
+    "kanji": "謝る",
+    "hiragana": "あやまる",
+    "katakana": "アヤマル",
+    "romaji": "ayamaru",
+    "meanings": [
+      "to apologize"
+    ],
+    "gloss": "to apologize",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0364",
+    "level": "N4",
+    "kanji": "昼間",
+    "hiragana": "ひるま",
+    "katakana": "ヒルマ",
+    "romaji": "hiruma",
+    "meanings": [
+      "daytime",
+      "during the day"
+    ],
+    "gloss": "daytime, during the day",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0365",
+    "level": "N4",
+    "kanji": "教育",
+    "hiragana": "きょういく",
+    "katakana": "キョウイク",
+    "romaji": "kyouiku",
+    "meanings": [
+      "education"
+    ],
+    "gloss": "education",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0366",
+    "level": "N4",
+    "kanji": "女性",
+    "hiragana": "じょせい",
+    "katakana": "ジョセイ",
+    "romaji": "josei",
+    "meanings": [
+      "woman"
+    ],
+    "gloss": "woman",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0367",
+    "level": "N4",
+    "kanji": "米",
+    "hiragana": "こめ",
+    "katakana": "コメ",
+    "romaji": "kome",
+    "meanings": [
+      "uncooked rice"
+    ],
+    "gloss": "uncooked rice",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0368",
+    "level": "N4",
+    "kanji": "邪魔",
+    "hiragana": "じゃま",
+    "katakana": "ジャマ",
+    "romaji": "jama",
+    "meanings": [
+      "hindrance",
+      "intrusion"
+    ],
+    "gloss": "hindrance, intrusion",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0369",
+    "level": "N4",
+    "kanji": "国際",
+    "hiragana": "こくさい",
+    "katakana": "コクサイ",
+    "romaji": "kokusai",
+    "meanings": [
+      "international"
+    ],
+    "gloss": "international",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0370",
+    "level": "N4",
+    "kanji": "隅",
+    "hiragana": "すみ",
+    "katakana": "スミ",
+    "romaji": "sumi",
+    "meanings": [
+      "corner"
+    ],
+    "gloss": "corner",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0371",
+    "level": "N4",
+    "kanji": "伺う",
+    "hiragana": "うかがう",
+    "katakana": "ウカガウ",
+    "romaji": "ukagau",
+    "meanings": [
+      "humble form of 行く",
+      "聞く  and 来る"
+    ],
+    "gloss": "humble form of 行く (いく), 聞く (きく) and 来る (くる)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0372",
+    "level": "N4",
+    "kanji": "再来週",
+    "hiragana": "さらいしゅう",
+    "katakana": "サライシュウ",
+    "romaji": "saraishuu",
+    "meanings": [
+      "the week after next"
+    ],
+    "gloss": "the week after next",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0373",
+    "level": "N4",
+    "kanji": "夢",
+    "hiragana": "ゆめ",
+    "katakana": "ユメ",
+    "romaji": "yume",
+    "meanings": [
+      "a dream"
+    ],
+    "gloss": "a dream",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0374",
+    "level": "N4",
+    "kanji": "喉",
+    "hiragana": "のど",
+    "katakana": "ノド",
+    "romaji": "nodo",
+    "meanings": [
+      "throat"
+    ],
+    "gloss": "throat",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0375",
+    "level": "N4",
+    "kanji": "最近",
+    "hiragana": "さいきん",
+    "katakana": "サイキン",
+    "romaji": "saikin",
+    "meanings": [
+      "recently",
+      "nowadays",
+      "in recent years",
+      "most recent",
+      "latest"
+    ],
+    "gloss": "recently, nowadays, in recent years, most recent, latest",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0376",
+    "level": "N4",
+    "kanji": "周り",
+    "hiragana": "まわり",
+    "katakana": "マワリ",
+    "romaji": "mawari",
+    "meanings": [
+      "surroundings"
+    ],
+    "gloss": "surroundings",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0377",
+    "level": "N4",
+    "kanji": "歴史",
+    "hiragana": "れきし",
+    "katakana": "レキシ",
+    "romaji": "rekishi",
+    "meanings": [
+      "history"
+    ],
+    "gloss": "history",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0378",
+    "level": "N4",
+    "kanji": "不便",
+    "hiragana": "ふべん",
+    "katakana": "フベン",
+    "romaji": "fuben",
+    "meanings": [
+      "inconvenience"
+    ],
+    "gloss": "inconvenience",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0379",
+    "level": "N4",
+    "kanji": "血",
+    "hiragana": "ち",
+    "katakana": "チ",
+    "romaji": "chi",
+    "meanings": [
+      "blood"
+    ],
+    "gloss": "blood",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0380",
+    "level": "N4",
+    "kanji": "～続ける",
+    "hiragana": "～つづける",
+    "katakana": "～ツヅケル",
+    "romaji": "~tsuzukeru",
+    "meanings": [
+      "to continue doing ~"
+    ],
+    "gloss": "to continue doing ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0381",
+    "level": "N4",
+    "kanji": "毛",
+    "hiragana": "け",
+    "katakana": "ケ",
+    "romaji": "ke",
+    "meanings": [
+      "hair",
+      "fur"
+    ],
+    "gloss": "hair, fur",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0382",
+    "level": "N4",
+    "kanji": "ひどい",
+    "hiragana": "ひどい",
+    "katakana": "ヒドイ",
+    "romaji": "hidoi",
+    "meanings": [
+      "terrible",
+      "awful",
+      "unfair",
+      "cruel"
+    ],
+    "gloss": "terrible, awful, unfair, cruel",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0383",
+    "level": "N4",
+    "kanji": "例えば",
+    "hiragana": "たとえば",
+    "katakana": "タトエバ",
+    "romaji": "tatoeba",
+    "meanings": [
+      "for example",
+      "e.g."
+    ],
+    "gloss": "for example, e.g.",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0384",
+    "level": "N4",
+    "kanji": "中々",
+    "hiragana": "なかなか",
+    "katakana": "ナカナカ",
+    "romaji": "nakanaka",
+    "meanings": [
+      "very",
+      "considerably",
+      "quite"
+    ],
+    "gloss": "very, considerably, quite",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0385",
+    "level": "N4",
+    "kanji": "随分",
+    "hiragana": "ずいぶん",
+    "katakana": "ズイブン",
+    "romaji": "zuibun",
+    "meanings": [
+      "extremely"
+    ],
+    "gloss": "extremely",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0386",
+    "level": "N4",
+    "kanji": "～やすい",
+    "hiragana": "～やすい",
+    "katakana": "～ヤスイ",
+    "romaji": "~yasui",
+    "meanings": [
+      "easy to do ~"
+    ],
+    "gloss": "easy to do ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0387",
+    "level": "N4",
+    "kanji": "押し入れ",
+    "hiragana": "おしいれ",
+    "katakana": "オシイレ",
+    "romaji": "oshiire",
+    "meanings": [
+      "closet"
+    ],
+    "gloss": "closet",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0388",
+    "level": "N4",
+    "kanji": "電灯",
+    "hiragana": "でんとう",
+    "katakana": "デントウ",
+    "romaji": "dentou",
+    "meanings": [
+      "electric light"
+    ],
+    "gloss": "electric light",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0389",
+    "level": "N4",
+    "kanji": "叱る",
+    "hiragana": "しかる",
+    "katakana": "シカル",
+    "romaji": "shikaru",
+    "meanings": [
+      "to scold"
+    ],
+    "gloss": "to scold",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0390",
+    "level": "N4",
+    "kanji": "サンダル",
+    "hiragana": "さんだる",
+    "katakana": "サンダル",
+    "romaji": "sandaru",
+    "meanings": [
+      "sandal"
+    ],
+    "gloss": "sandal",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0391",
+    "level": "N4",
+    "kanji": "びっくりする",
+    "hiragana": "びっくりする",
+    "katakana": "ビックリスル",
+    "romaji": "bikkurisuru",
+    "meanings": [
+      "to be surprised"
+    ],
+    "gloss": "to be surprised",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0392",
+    "level": "N4",
+    "kanji": "うまい",
+    "hiragana": "うまい",
+    "katakana": "ウマイ",
+    "romaji": "umai",
+    "meanings": [
+      "delicious",
+      "skillful",
+      "fortunate"
+    ],
+    "gloss": "delicious; skillful; fortunate",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0393",
+    "level": "N4",
+    "kanji": "変える",
+    "hiragana": "かえる",
+    "katakana": "カエル",
+    "romaji": "kaeru",
+    "meanings": [
+      "to change",
+      "to alter",
+      "to vary"
+    ],
+    "gloss": "to change, to alter, to vary",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0394",
+    "level": "N4",
+    "kanji": "講堂",
+    "hiragana": "こうどう",
+    "katakana": "コウドウ",
+    "romaji": "koudou",
+    "meanings": [
+      "auditorium"
+    ],
+    "gloss": "auditorium",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0395",
+    "level": "N4",
+    "kanji": "子",
+    "hiragana": "こ",
+    "katakana": "コ",
+    "romaji": "ko",
+    "meanings": [
+      "child"
+    ],
+    "gloss": "child",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0396",
+    "level": "N4",
+    "kanji": "沸かす",
+    "hiragana": "わかす",
+    "katakana": "ワカス",
+    "romaji": "wakasu",
+    "meanings": [
+      "to boil"
+    ],
+    "gloss": "to boil",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0397",
+    "level": "N4",
+    "kanji": "レジ",
+    "hiragana": "れじ",
+    "katakana": "レジ",
+    "romaji": "reji",
+    "meanings": [
+      "register"
+    ],
+    "gloss": "register",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0398",
+    "level": "N4",
+    "kanji": "しばらく",
+    "hiragana": "しばらく",
+    "katakana": "シバラク",
+    "romaji": "shibaraku",
+    "meanings": [
+      "little while"
+    ],
+    "gloss": "little while",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0399",
+    "level": "N4",
+    "kanji": "特に",
+    "hiragana": "とくに",
+    "katakana": "トクニ",
+    "romaji": "tokuni",
+    "meanings": [
+      "particularly"
+    ],
+    "gloss": "particularly",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0400",
+    "level": "N4",
+    "kanji": "空く",
+    "hiragana": "あく",
+    "katakana": "アク",
+    "romaji": "aku",
+    "meanings": [
+      "to open",
+      "to become empty"
+    ],
+    "gloss": "to open, to become empty (vacant)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0401",
+    "level": "N4",
+    "kanji": "計画",
+    "hiragana": "けいかくする",
+    "katakana": "ケイカクスル",
+    "romaji": "keikakusuru",
+    "meanings": [
+      "plan",
+      "project",
+      "schedule"
+    ],
+    "gloss": "plan, project, schedule",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0402",
+    "level": "N4",
+    "kanji": "通り",
+    "hiragana": "とおり",
+    "katakana": "トオリ",
+    "romaji": "toori",
+    "meanings": [
+      "~ Street",
+      "~ Avenue"
+    ],
+    "gloss": "~ Street, ~ Avenue",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0403",
+    "level": "N4",
+    "kanji": "下着",
+    "hiragana": "したぎ",
+    "katakana": "シタギ",
+    "romaji": "shitagi",
+    "meanings": [
+      "underwear"
+    ],
+    "gloss": "underwear",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0404",
+    "level": "N4",
+    "kanji": "経済",
+    "hiragana": "けいざい",
+    "katakana": "ケイザイ",
+    "romaji": "keizai",
+    "meanings": [
+      "economics",
+      "finance",
+      "economy"
+    ],
+    "gloss": "economics, finance, economy",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0405",
+    "level": "N4",
+    "kanji": "こう",
+    "hiragana": "こう",
+    "katakana": "コウ",
+    "romaji": "kou",
+    "meanings": [
+      "like this",
+      "this way"
+    ],
+    "gloss": "like this, this way",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0406",
+    "level": "N4",
+    "kanji": "是非",
+    "hiragana": "ぜひ",
+    "katakana": "ゼヒ",
+    "romaji": "zehi",
+    "meanings": [
+      "certainly",
+      "by all means",
+      "without fail"
+    ],
+    "gloss": "certainly, by all means; without fail",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0407",
+    "level": "N4",
+    "kanji": "裏",
+    "hiragana": "うら",
+    "katakana": "ウラ",
+    "romaji": "ura",
+    "meanings": [
+      "reverse side",
+      "back"
+    ],
+    "gloss": "reverse side, back",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0408",
+    "level": "N4",
+    "kanji": "為",
+    "hiragana": "ため",
+    "katakana": "タメ",
+    "romaji": "tame",
+    "meanings": [
+      "good",
+      "advantage",
+      "in order to"
+    ],
+    "gloss": "good, advantage, in order to",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0409",
+    "level": "N4",
+    "kanji": "おいでになる",
+    "hiragana": "おいでになる",
+    "katakana": "オイデニナル",
+    "romaji": "oideninaru",
+    "meanings": [
+      "to be"
+    ],
+    "gloss": "(hon.) to be",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0410",
+    "level": "N4",
+    "kanji": "変わる",
+    "hiragana": "かわる",
+    "katakana": "カワル",
+    "romaji": "kawaru",
+    "meanings": [
+      "to change",
+      "to be transformed",
+      "to vary"
+    ],
+    "gloss": "to change (v.i.), to be transformed, to vary",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0411",
+    "level": "N4",
+    "kanji": "以外",
+    "hiragana": "いがい",
+    "katakana": "イガイ",
+    "romaji": "igai",
+    "meanings": [
+      "other than",
+      "with the exception of",
+      "excepting"
+    ],
+    "gloss": "other than, with the exception of, excepting",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0412",
+    "level": "N4",
+    "kanji": "済む",
+    "hiragana": "すむ",
+    "katakana": "スム",
+    "romaji": "sumu",
+    "meanings": [
+      "to finish",
+      "to end"
+    ],
+    "gloss": "to finish, to end",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0413",
+    "level": "N4",
+    "kanji": "ハンバーグ",
+    "hiragana": "はんばーぐ",
+    "katakana": "ハンバーグ",
+    "romaji": "hanbaagu",
+    "meanings": [
+      "hamburger steak"
+    ],
+    "gloss": "hamburger steak",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0414",
+    "level": "N4",
+    "kanji": "市",
+    "hiragana": "し",
+    "katakana": "シ",
+    "romaji": "shi",
+    "meanings": [
+      "city"
+    ],
+    "gloss": "city",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0415",
+    "level": "N4",
+    "kanji": "引き出し",
+    "hiragana": "ひきだし",
+    "katakana": "ヒキダシ",
+    "romaji": "hikidashi",
+    "meanings": [
+      "drawer"
+    ],
+    "gloss": "drawer",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0416",
+    "level": "N4",
+    "kanji": "遊び",
+    "hiragana": "あそび",
+    "katakana": "アソビ",
+    "romaji": "asobi",
+    "meanings": [
+      "play"
+    ],
+    "gloss": "play",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0417",
+    "level": "N4",
+    "kanji": "支度",
+    "hiragana": "したくする",
+    "katakana": "シタクスル",
+    "romaji": "shitakusuru",
+    "meanings": [
+      "preparation"
+    ],
+    "gloss": "preparation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0418",
+    "level": "N4",
+    "kanji": "～始める",
+    "hiragana": "～はじめる",
+    "katakana": "～ハジメル",
+    "romaji": "~hajimeru",
+    "meanings": [
+      "to start doing ~"
+    ],
+    "gloss": "to start doing ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0419",
+    "level": "N4",
+    "kanji": "見える",
+    "hiragana": "みえる",
+    "katakana": "ミエル",
+    "romaji": "mieru",
+    "meanings": [
+      "to be visible",
+      "-- polite verb meaning 来る  --"
+    ],
+    "gloss": "to be visible; -- polite verb meaning 来る (くる) --",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0420",
+    "level": "N4",
+    "kanji": "十分",
+    "hiragana": "じゅうぶん",
+    "katakana": "ジュウブン",
+    "romaji": "juubun",
+    "meanings": [
+      "enough"
+    ],
+    "gloss": "enough",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0421",
+    "level": "N4",
+    "kanji": "音",
+    "hiragana": "おと",
+    "katakana": "オト",
+    "romaji": "oto",
+    "meanings": [
+      "sound",
+      "note"
+    ],
+    "gloss": "sound, note",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0422",
+    "level": "N4",
+    "kanji": "きっと",
+    "hiragana": "きっと",
+    "katakana": "キット",
+    "romaji": "kitto",
+    "meanings": [
+      "surely",
+      "definitely",
+      "undoubtedly",
+      "certainly"
+    ],
+    "gloss": "surely, definitely, undoubtedly, certainly",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0423",
+    "level": "N4",
+    "kanji": "まず",
+    "hiragana": "まず",
+    "katakana": "マズ",
+    "romaji": "mazu",
+    "meanings": [
+      "first",
+      "to start with"
+    ],
+    "gloss": "first (of all), to start with",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0424",
+    "level": "N4",
+    "kanji": "遠く",
+    "hiragana": "とおく",
+    "katakana": "トオク",
+    "romaji": "tooku",
+    "meanings": [
+      "far away",
+      "distant"
+    ],
+    "gloss": "far away, distant",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0425",
+    "level": "N4",
+    "kanji": "大体",
+    "hiragana": "だいたい",
+    "katakana": "ダイタイ",
+    "romaji": "daitai",
+    "meanings": [
+      "approximately",
+      "in most cases",
+      "in general",
+      "to begin with"
+    ],
+    "gloss": "approximately; in most cases; in general; to begin with (same as もともと)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0426",
+    "level": "N4",
+    "kanji": "折れる",
+    "hiragana": "おれる",
+    "katakana": "オレル",
+    "romaji": "oreru",
+    "meanings": [
+      "to break",
+      "to be folded",
+      "to give in",
+      "to turn"
+    ],
+    "gloss": "to break, to be folded, to give in; to turn (a corner)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0427",
+    "level": "N4",
+    "kanji": "正しい",
+    "hiragana": "ただしい",
+    "katakana": "タダシイ",
+    "romaji": "tadashii",
+    "meanings": [
+      "correct"
+    ],
+    "gloss": "correct",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0428",
+    "level": "N4",
+    "kanji": "輸入",
+    "hiragana": "ゆにゅう",
+    "katakana": "ユニュウ",
+    "romaji": "yunyuu",
+    "meanings": [
+      "import"
+    ],
+    "gloss": "import",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0429",
+    "level": "N4",
+    "kanji": "返事",
+    "hiragana": "へんじ",
+    "katakana": "ヘンジ",
+    "romaji": "henji",
+    "meanings": [
+      "reply",
+      "answer"
+    ],
+    "gloss": "reply, answer",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0430",
+    "level": "N4",
+    "kanji": "都",
+    "hiragana": "と",
+    "katakana": "ト",
+    "romaji": "to",
+    "meanings": [
+      "metropolitan"
+    ],
+    "gloss": "metropolitan",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0431",
+    "level": "N4",
+    "kanji": "産業",
+    "hiragana": "さんぎょう",
+    "katakana": "サンギョウ",
+    "romaji": "sangyou",
+    "meanings": [
+      "industry"
+    ],
+    "gloss": "industry",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0432",
+    "level": "N4",
+    "kanji": "伝える",
+    "hiragana": "つたえる",
+    "katakana": "ツタエル",
+    "romaji": "tsutaeru",
+    "meanings": [
+      "to convey",
+      "to tell",
+      "to report"
+    ],
+    "gloss": "to convey (a message); to tell, to report",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0433",
+    "level": "N4",
+    "kanji": "お金持ち",
+    "hiragana": "かねもち; おかねもち",
+    "katakana": "カネモチ; オカネモチ",
+    "romaji": "kanemochi; okanemochi",
+    "meanings": [
+      "rich person"
+    ],
+    "gloss": "rich person",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0434",
+    "level": "N4",
+    "kanji": "説明",
+    "hiragana": "せつめい",
+    "katakana": "セツメイ",
+    "romaji": "setsumei",
+    "meanings": [
+      "explanation"
+    ],
+    "gloss": "explanation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0435",
+    "level": "N4",
+    "kanji": "島",
+    "hiragana": "しま",
+    "katakana": "シマ",
+    "romaji": "shima",
+    "meanings": [
+      "island"
+    ],
+    "gloss": "island",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0436",
+    "level": "N4",
+    "kanji": "道具",
+    "hiragana": "どうぐ",
+    "katakana": "ドウグ",
+    "romaji": "dougu",
+    "meanings": [
+      "tool"
+    ],
+    "gloss": "tool",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0437",
+    "level": "N4",
+    "kanji": "滑る",
+    "hiragana": "すべる",
+    "katakana": "スベル",
+    "romaji": "suberu",
+    "meanings": [
+      "to slide",
+      "to slip"
+    ],
+    "gloss": "to slide, to slip",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0438",
+    "level": "N4",
+    "kanji": "それほど",
+    "hiragana": "それほど",
+    "katakana": "ソレホド",
+    "romaji": "sorehodo",
+    "meanings": [
+      "to that degree",
+      "extent"
+    ],
+    "gloss": "to that degree; extent",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0439",
+    "level": "N4",
+    "kanji": "以上",
+    "hiragana": "いじょう",
+    "katakana": "イジョウ",
+    "romaji": "ijou",
+    "meanings": [
+      "more than",
+      "this is all"
+    ],
+    "gloss": "more than; this is all",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0440",
+    "level": "N4",
+    "kanji": "～まま",
+    "hiragana": "～まま",
+    "katakana": "～ママ",
+    "romaji": "~mama",
+    "meanings": [
+      "as it is"
+    ],
+    "gloss": "as it is",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0441",
+    "level": "N4",
+    "kanji": "特急",
+    "hiragana": "とっきゅう",
+    "katakana": "トッキュウ",
+    "romaji": "tokkyuu",
+    "meanings": [
+      "limited express"
+    ],
+    "gloss": "limited express (train faster than an express)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0442",
+    "level": "N4",
+    "kanji": "プレゼント",
+    "hiragana": "ぷれぜんと",
+    "katakana": "プレゼント",
+    "romaji": "purezento",
+    "meanings": [
+      "present",
+      "gift"
+    ],
+    "gloss": "present, gift",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0443",
+    "level": "N4",
+    "kanji": "～(に) よると",
+    "hiragana": "～(に) よると",
+    "katakana": "～(ニ) ヨルト",
+    "romaji": "~(ni) yoruto",
+    "meanings": [
+      "according to ~"
+    ],
+    "gloss": "according to ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0444",
+    "level": "N4",
+    "kanji": "妻",
+    "hiragana": "つま",
+    "katakana": "ツマ",
+    "romaji": "tsuma",
+    "meanings": [
+      "wife"
+    ],
+    "gloss": "wife (humble)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0445",
+    "level": "N4",
+    "kanji": "帰り",
+    "hiragana": "かえり",
+    "katakana": "カエリ",
+    "romaji": "kaeri",
+    "meanings": [
+      "return",
+      "coming back"
+    ],
+    "gloss": "return, coming back",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0446",
+    "level": "N4",
+    "kanji": "具合",
+    "hiragana": "ぐあい",
+    "katakana": "グアイ",
+    "romaji": "guai",
+    "meanings": [
+      "condition",
+      "state",
+      "health"
+    ],
+    "gloss": "condition, state, health",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0447",
+    "level": "N4",
+    "kanji": "堅; 硬; 固い",
+    "hiragana": "かたい",
+    "katakana": "カタイ",
+    "romaji": "katai",
+    "meanings": [
+      "solid",
+      "hard",
+      "firm"
+    ],
+    "gloss": "solid, hard, firm",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0448",
+    "level": "N4",
+    "kanji": "駐車場",
+    "hiragana": "ちゅうしゃじょう",
+    "katakana": "チュウシャジョウ",
+    "romaji": "chuushajou",
+    "meanings": [
+      "parking lot"
+    ],
+    "gloss": "parking lot",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0449",
+    "level": "N4",
+    "kanji": "スーツ",
+    "hiragana": "すーつ",
+    "katakana": "スーツ",
+    "romaji": "suutsu",
+    "meanings": [
+      "suit"
+    ],
+    "gloss": "suit",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0450",
+    "level": "N4",
+    "kanji": "危険",
+    "hiragana": "きけん",
+    "katakana": "キケン",
+    "romaji": "kiken",
+    "meanings": [
+      "danger",
+      "risk",
+      "hazard"
+    ],
+    "gloss": "danger, risk, hazard",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0451",
+    "level": "N4",
+    "kanji": "髪",
+    "hiragana": "かみ",
+    "katakana": "カミ",
+    "romaji": "kami",
+    "meanings": [
+      "hair"
+    ],
+    "gloss": "hair",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0452",
+    "level": "N4",
+    "kanji": "天気予報",
+    "hiragana": "てんきよほう",
+    "katakana": "テンキヨホウ",
+    "romaji": "tenkiyohou",
+    "meanings": [
+      "weather forecast"
+    ],
+    "gloss": "weather forecast",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0453",
+    "level": "N4",
+    "kanji": "彼女",
+    "hiragana": "かのじょ",
+    "katakana": "カノジョ",
+    "romaji": "kanojo",
+    "meanings": [
+      "girlfriend",
+      "she"
+    ],
+    "gloss": "girlfriend; she",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0454",
+    "level": "N4",
+    "kanji": "間",
+    "hiragana": "あいだ",
+    "katakana": "アイダ",
+    "romaji": "aida",
+    "meanings": [
+      "space",
+      "interval"
+    ],
+    "gloss": "space, interval",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0455",
+    "level": "N4",
+    "kanji": "卒業",
+    "hiragana": "そつぎょう",
+    "katakana": "ソツギョウ",
+    "romaji": "sotsugyou",
+    "meanings": [
+      "graduation"
+    ],
+    "gloss": "graduation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0456",
+    "level": "N4",
+    "kanji": "それで",
+    "hiragana": "それで",
+    "katakana": "ソレデ",
+    "romaji": "sorede",
+    "meanings": [
+      "and",
+      "thereupon",
+      "because of that"
+    ],
+    "gloss": "and (conj.), thereupon, because of that",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0457",
+    "level": "N4",
+    "kanji": "枝",
+    "hiragana": "えだ",
+    "katakana": "エダ",
+    "romaji": "eda",
+    "meanings": [
+      "branch",
+      "twig"
+    ],
+    "gloss": "branch, twig",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0458",
+    "level": "N4",
+    "kanji": "専門",
+    "hiragana": "せんもん",
+    "katakana": "センモン",
+    "romaji": "senmon",
+    "meanings": [
+      "major",
+      "speciality"
+    ],
+    "gloss": "major; speciality",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0459",
+    "level": "N4",
+    "kanji": "そろそろ",
+    "hiragana": "そろそろ",
+    "katakana": "ソロソロ",
+    "romaji": "sorosoro",
+    "meanings": [
+      "gradually",
+      "soon"
+    ],
+    "gloss": "gradually, soon",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0460",
+    "level": "N4",
+    "kanji": "送る",
+    "hiragana": "おくる",
+    "katakana": "オクル",
+    "romaji": "okuru",
+    "meanings": [
+      "to send",
+      "to dispatch"
+    ],
+    "gloss": "to send, to dispatch",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0461",
+    "level": "N4",
+    "kanji": "あげる",
+    "hiragana": "あげる",
+    "katakana": "アゲル",
+    "romaji": "ageru",
+    "meanings": [
+      "to give"
+    ],
+    "gloss": "to give",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0462",
+    "level": "N4",
+    "kanji": "騒ぐ",
+    "hiragana": "さわぐ",
+    "katakana": "サワグ",
+    "romaji": "sawagu",
+    "meanings": [
+      "to make noise",
+      "to clamor"
+    ],
+    "gloss": "to make noise, to clamor",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0463",
+    "level": "N4",
+    "kanji": "尋ねる",
+    "hiragana": "たずねる",
+    "katakana": "タズネル",
+    "romaji": "tazuneru",
+    "meanings": [
+      "to inquire"
+    ],
+    "gloss": "to inquire (same as 質問する)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0464",
+    "level": "N4",
+    "kanji": "放送",
+    "hiragana": "ほうそうする",
+    "katakana": "ホウソウスル",
+    "romaji": "housousuru",
+    "meanings": [
+      "broadcasting"
+    ],
+    "gloss": "broadcasting",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0465",
+    "level": "N4",
+    "kanji": "政治",
+    "hiragana": "せいじ",
+    "katakana": "セイジ",
+    "romaji": "seiji",
+    "meanings": [
+      "politics"
+    ],
+    "gloss": "politics",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0466",
+    "level": "N4",
+    "kanji": "市民",
+    "hiragana": "しみん",
+    "katakana": "シミン",
+    "romaji": "shimin",
+    "meanings": [
+      "citizen"
+    ],
+    "gloss": "citizen",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0467",
+    "level": "N4",
+    "kanji": "ファックス",
+    "hiragana": "ふぁっくす",
+    "katakana": "ファックス",
+    "romaji": "fakkusu",
+    "meanings": [
+      "fax"
+    ],
+    "gloss": "fax",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0468",
+    "level": "N4",
+    "kanji": "負ける",
+    "hiragana": "まける",
+    "katakana": "マケル",
+    "romaji": "makeru",
+    "meanings": [
+      "to lose",
+      "to be defeated"
+    ],
+    "gloss": "to lose (a game) (v.i.), to be defeated",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0469",
+    "level": "N4",
+    "kanji": "指輪",
+    "hiragana": "ゆびわ",
+    "katakana": "ユビワ",
+    "romaji": "yubiwa",
+    "meanings": [
+      "ring"
+    ],
+    "gloss": "(finger) ring",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0470",
+    "level": "N4",
+    "kanji": "田舎",
+    "hiragana": "いなか",
+    "katakana": "イナカ",
+    "romaji": "inaka",
+    "meanings": [
+      "rural",
+      "countryside"
+    ],
+    "gloss": "rural, countryside",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0471",
+    "level": "N4",
+    "kanji": "見つける",
+    "hiragana": "みつける",
+    "katakana": "ミツケル",
+    "romaji": "mitsukeru",
+    "meanings": [
+      "to discover",
+      "to find"
+    ],
+    "gloss": "to discover, to find (v.t.)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0472",
+    "level": "N4",
+    "kanji": "高校生",
+    "hiragana": "こうこうせい",
+    "katakana": "コウコウセイ",
+    "romaji": "koukousei",
+    "meanings": [
+      "high school student"
+    ],
+    "gloss": "high school student",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0473",
+    "level": "N4",
+    "kanji": "講義",
+    "hiragana": "こうぎ",
+    "katakana": "コウギ",
+    "romaji": "kougi",
+    "meanings": [
+      "a lecture"
+    ],
+    "gloss": "a lecture",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0474",
+    "level": "N4",
+    "kanji": "そんなに",
+    "hiragana": "そんなに",
+    "katakana": "ソンナニ",
+    "romaji": "sonnani",
+    "meanings": [
+      "so much",
+      "like that"
+    ],
+    "gloss": "so much, like that",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0475",
+    "level": "N4",
+    "kanji": "昼休み",
+    "hiragana": "ひるやすみ",
+    "katakana": "ヒルヤスミ",
+    "romaji": "hiruyasumi",
+    "meanings": [
+      "lunch break",
+      "noon recess"
+    ],
+    "gloss": "lunch break, noon recess",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0476",
+    "level": "N4",
+    "kanji": "忘れ物",
+    "hiragana": "わすれもの",
+    "katakana": "ワスレモノ",
+    "romaji": "wasuremono",
+    "meanings": [
+      "lost article",
+      "something forgotten"
+    ],
+    "gloss": "lost article, something forgotten",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0477",
+    "level": "N4",
+    "kanji": "下りる",
+    "hiragana": "おりる",
+    "katakana": "オリル",
+    "romaji": "oriru",
+    "meanings": [
+      "to get down",
+      "to go",
+      "come down"
+    ],
+    "gloss": "to get down, to go; come down",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0478",
+    "level": "N4",
+    "kanji": "腕",
+    "hiragana": "うで",
+    "katakana": "ウデ",
+    "romaji": "ude",
+    "meanings": [
+      "arm"
+    ],
+    "gloss": "arm (in reference to body)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0479",
+    "level": "N4",
+    "kanji": "訳",
+    "hiragana": "わけ",
+    "katakana": "ワケ",
+    "romaji": "wake",
+    "meanings": [
+      "reason",
+      "explanation"
+    ],
+    "gloss": "reason; explanation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0480",
+    "level": "N4",
+    "kanji": "承知",
+    "hiragana": "しょうちする",
+    "katakana": "ショウチスル",
+    "romaji": "shouchisuru",
+    "meanings": [
+      "consent",
+      "acceptance"
+    ],
+    "gloss": "consent, acceptance",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0481",
+    "level": "N4",
+    "kanji": "日記",
+    "hiragana": "にっき",
+    "katakana": "ニッキ",
+    "romaji": "nikki",
+    "meanings": [
+      "diary",
+      "journal"
+    ],
+    "gloss": "diary, journal",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0482",
+    "level": "N4",
+    "kanji": "高校; 高等学校",
+    "hiragana": "こうこう; こうとうがっこう",
+    "katakana": "コウコウ; コウトウガッコウ",
+    "romaji": "koukou; koutougakkou",
+    "meanings": [
+      "high school",
+      "senior high school"
+    ],
+    "gloss": "high school; senior high school",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0483",
+    "level": "N4",
+    "kanji": "似る",
+    "hiragana": "にる",
+    "katakana": "ニル",
+    "romaji": "niru",
+    "meanings": [
+      "to resemble",
+      "to be similar"
+    ],
+    "gloss": "to resemble, to be similar",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0484",
+    "level": "N4",
+    "kanji": "～おわる",
+    "hiragana": "～おわる",
+    "katakana": "～オワル",
+    "romaji": "~owaru",
+    "meanings": [
+      "to finish doing ~"
+    ],
+    "gloss": "to finish doing ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0485",
+    "level": "N4",
+    "kanji": "暖房",
+    "hiragana": "だんぼう",
+    "katakana": "ダンボウ",
+    "romaji": "danbou",
+    "meanings": [
+      "heating"
+    ],
+    "gloss": "heating",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0486",
+    "level": "N4",
+    "kanji": "留守",
+    "hiragana": "るす",
+    "katakana": "ルス",
+    "romaji": "rusu",
+    "meanings": [
+      "absence",
+      "not at home"
+    ],
+    "gloss": "absence; not at home",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0487",
+    "level": "N4",
+    "kanji": "割合",
+    "hiragana": "わりあい",
+    "katakana": "ワリアイ",
+    "romaji": "wariai",
+    "meanings": [
+      "rate",
+      "ratio",
+      "percentage"
+    ],
+    "gloss": "rate, ratio, percentage",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0488",
+    "level": "N4",
+    "kanji": "寺",
+    "hiragana": "てら",
+    "katakana": "テラ",
+    "romaji": "tera",
+    "meanings": [
+      "Buddhist temple"
+    ],
+    "gloss": "Buddhist temple",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0489",
+    "level": "N4",
+    "kanji": "慣れる",
+    "hiragana": "なれる",
+    "katakana": "ナレル",
+    "romaji": "nareru",
+    "meanings": [
+      "to grow accustomed to"
+    ],
+    "gloss": "to grow accustomed to",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0490",
+    "level": "N4",
+    "kanji": "普通",
+    "hiragana": "ふつう",
+    "katakana": "フツウ",
+    "romaji": "futsuu",
+    "meanings": [
+      "common",
+      "usual"
+    ],
+    "gloss": "common; usual",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0491",
+    "level": "N4",
+    "kanji": "手伝う",
+    "hiragana": "てつだう",
+    "katakana": "テツダウ",
+    "romaji": "tetsudau",
+    "meanings": [
+      "to help"
+    ],
+    "gloss": "to help",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0492",
+    "level": "N4",
+    "kanji": "なるほど",
+    "hiragana": "なるほど",
+    "katakana": "ナルホド",
+    "romaji": "naruhodo",
+    "meanings": [
+      "I see",
+      "I now understand"
+    ],
+    "gloss": "I see; I now understand",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0493",
+    "level": "N4",
+    "kanji": "くださる",
+    "hiragana": "くださる",
+    "katakana": "クダサル",
+    "romaji": "kudasaru",
+    "meanings": [
+      "to give",
+      "to confer"
+    ],
+    "gloss": "(hon.) to give, to confer",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0494",
+    "level": "N4",
+    "kanji": "息子",
+    "hiragana": "むすこ",
+    "katakana": "ムスコ",
+    "romaji": "musuko",
+    "meanings": [
+      "son"
+    ],
+    "gloss": "(humble) son",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0495",
+    "level": "N4",
+    "kanji": "お子さん",
+    "hiragana": "おこさん",
+    "katakana": "オコサン",
+    "romaji": "okosan",
+    "meanings": [
+      "child"
+    ],
+    "gloss": "(someone else's) child (polite)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0496",
+    "level": "N4",
+    "kanji": "会場",
+    "hiragana": "かいじょう",
+    "katakana": "カイジョウ",
+    "romaji": "kaijou",
+    "meanings": [
+      "venue",
+      "meeting place"
+    ],
+    "gloss": "venue, meeting place",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0497",
+    "level": "N4",
+    "kanji": "笑う",
+    "hiragana": "わらう",
+    "katakana": "ワラウ",
+    "romaji": "warau",
+    "meanings": [
+      "to laugh",
+      "to smile"
+    ],
+    "gloss": "to laugh, to smile",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0498",
+    "level": "N4",
+    "kanji": "運ぶ",
+    "hiragana": "はこぶ",
+    "katakana": "ハコブ",
+    "romaji": "hakobu",
+    "meanings": [
+      "to transport",
+      "to carry"
+    ],
+    "gloss": "to transport, to carry",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0499",
+    "level": "N4",
+    "kanji": "文学",
+    "hiragana": "ぶんがく",
+    "katakana": "ブンガク",
+    "romaji": "bungaku",
+    "meanings": [
+      "literature"
+    ],
+    "gloss": "literature",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0500",
+    "level": "N4",
+    "kanji": "光",
+    "hiragana": "ひかり",
+    "katakana": "ヒカリ",
+    "romaji": "hikari",
+    "meanings": [
+      "light"
+    ],
+    "gloss": "light",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0501",
+    "level": "N4",
+    "kanji": "お見舞い",
+    "hiragana": "おみまい",
+    "katakana": "オミマイ",
+    "romaji": "omimai",
+    "meanings": [
+      "calling on someone who is ill",
+      "visit"
+    ],
+    "gloss": "calling on someone who is ill, visit",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0502",
+    "level": "N4",
+    "kanji": "席",
+    "hiragana": "せき",
+    "katakana": "セキ",
+    "romaji": "seki",
+    "meanings": [
+      "a seat"
+    ],
+    "gloss": "a seat",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0503",
+    "level": "N4",
+    "kanji": "～様",
+    "hiragana": "～さま",
+    "katakana": "～サマ",
+    "romaji": "~sama",
+    "meanings": [
+      "Mr.",
+      "Mrs.",
+      "Ms."
+    ],
+    "gloss": "Mr., Mrs., Ms.",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0504",
+    "level": "N4",
+    "kanji": "ご存じ",
+    "hiragana": "ごぞんじ",
+    "katakana": "ゴゾンジ",
+    "romaji": "gozonji",
+    "meanings": [
+      "knowing",
+      "acquaintance"
+    ],
+    "gloss": "knowing, acquaintance",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0505",
+    "level": "N4",
+    "kanji": "下る",
+    "hiragana": "さがる",
+    "katakana": "サガル",
+    "romaji": "sagaru",
+    "meanings": [
+      "to descend",
+      "to drop",
+      "to fall"
+    ],
+    "gloss": "to descend, to drop, to fall",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0506",
+    "level": "N4",
+    "kanji": "字",
+    "hiragana": "じ",
+    "katakana": "ジ",
+    "romaji": "ji",
+    "meanings": [
+      "letter",
+      "character"
+    ],
+    "gloss": "letter; character",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0507",
+    "level": "N4",
+    "kanji": "アジア",
+    "hiragana": "あじあ",
+    "katakana": "アジア",
+    "romaji": "ajia",
+    "meanings": [
+      "Asia"
+    ],
+    "gloss": "Asia",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0508",
+    "level": "N4",
+    "kanji": "褒める",
+    "hiragana": "ほめる",
+    "katakana": "ホメル",
+    "romaji": "homeru",
+    "meanings": [
+      "to praise",
+      "to say nice things"
+    ],
+    "gloss": "to praise; to say nice things",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0509",
+    "level": "N4",
+    "kanji": "空く",
+    "hiragana": "すく",
+    "katakana": "スク",
+    "romaji": "suku",
+    "meanings": [
+      "to be empty",
+      "to be less crowded"
+    ],
+    "gloss": "to be empty (in reference to people), to be less crowded",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0510",
+    "level": "N4",
+    "kanji": "あ",
+    "hiragana": "あ",
+    "katakana": "ア",
+    "romaji": "a",
+    "meanings": [
+      "Ah"
+    ],
+    "gloss": "Ah",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0511",
+    "level": "N4",
+    "kanji": "最も",
+    "hiragana": "もっとも",
+    "katakana": "モットモ",
+    "romaji": "mottomo",
+    "meanings": [
+      "most"
+    ],
+    "gloss": "most",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0512",
+    "level": "N4",
+    "kanji": "合う",
+    "hiragana": "あう",
+    "katakana": "アウ",
+    "romaji": "au",
+    "meanings": [
+      "to fit",
+      "to match"
+    ],
+    "gloss": "to fit, to match",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0513",
+    "level": "N4",
+    "kanji": "～代",
+    "hiragana": "～だい",
+    "katakana": "～ダイ",
+    "romaji": "~dai",
+    "meanings": [
+      "~ age",
+      "period"
+    ],
+    "gloss": "~ age; period",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0514",
+    "level": "N4",
+    "kanji": "最後",
+    "hiragana": "さいご",
+    "katakana": "サイゴ",
+    "romaji": "saigo",
+    "meanings": [
+      "last",
+      "end"
+    ],
+    "gloss": "last, end",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0515",
+    "level": "N4",
+    "kanji": "値段",
+    "hiragana": "ねだん",
+    "katakana": "ネダン",
+    "romaji": "nedan",
+    "meanings": [
+      "price"
+    ],
+    "gloss": "price",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0516",
+    "level": "N4",
+    "kanji": "退院",
+    "hiragana": "たいいんする",
+    "katakana": "タイインスル",
+    "romaji": "taiinsuru",
+    "meanings": [
+      "leaving hospital"
+    ],
+    "gloss": "leaving hospital",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0517",
+    "level": "N4",
+    "kanji": "展覧会",
+    "hiragana": "てんらんかい",
+    "katakana": "テンランカイ",
+    "romaji": "tenrankai",
+    "meanings": [
+      "exhibition"
+    ],
+    "gloss": "exhibition",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0518",
+    "level": "N4",
+    "kanji": "久しぶり",
+    "hiragana": "ひさしぶり",
+    "katakana": "ヒサシブリ",
+    "romaji": "hisashiburi",
+    "meanings": [
+      "it has been a long time",
+      "for the first time in a long time"
+    ],
+    "gloss": "it has been a long time; for the first time in a long time",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0519",
+    "level": "N4",
+    "kanji": "カーテン",
+    "hiragana": "かーてん",
+    "katakana": "カーテン",
+    "romaji": "kaaten",
+    "meanings": [
+      "curtain"
+    ],
+    "gloss": "curtain",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0520",
+    "level": "N4",
+    "kanji": "汽車",
+    "hiragana": "きしゃ",
+    "katakana": "キシャ",
+    "romaji": "kisha",
+    "meanings": [
+      "train"
+    ],
+    "gloss": "train (steam)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0521",
+    "level": "N4",
+    "kanji": "遅れる",
+    "hiragana": "おくれる",
+    "katakana": "オクレル",
+    "romaji": "okureru",
+    "meanings": [
+      "to  become late"
+    ],
+    "gloss": "to (be) become late",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0522",
+    "level": "N4",
+    "kanji": "見つかる",
+    "hiragana": "みつかる",
+    "katakana": "ミツカル",
+    "romaji": "mitsukaru",
+    "meanings": [
+      "to be found",
+      "to be discovered"
+    ],
+    "gloss": "to be found (v.i.), to be discovered",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0523",
+    "level": "N4",
+    "kanji": "召し上がる",
+    "hiragana": "めしあがる",
+    "katakana": "メシアガル",
+    "romaji": "meshiagaru",
+    "meanings": [
+      "-- honorific form of 食べる  and 飲む  --"
+    ],
+    "gloss": "-- honorific form of 食べる (たべる) and 飲む (のむ) --",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0524",
+    "level": "N4",
+    "kanji": "太る",
+    "hiragana": "ふとる",
+    "katakana": "フトル",
+    "romaji": "futoru",
+    "meanings": [
+      "to gain weight"
+    ],
+    "gloss": "to gain weight",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0525",
+    "level": "N4",
+    "kanji": "注射",
+    "hiragana": "ちゅうしゃ",
+    "katakana": "チュウシャ",
+    "romaji": "chuusha",
+    "meanings": [
+      "injection"
+    ],
+    "gloss": "injection",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0526",
+    "level": "N4",
+    "kanji": "様",
+    "hiragana": "よう",
+    "katakana": "ヨウ",
+    "romaji": "you",
+    "meanings": [
+      "way",
+      "manner",
+      "kind"
+    ],
+    "gloss": "way, manner, kind",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0527",
+    "level": "N4",
+    "kanji": "～おき",
+    "hiragana": "～おき",
+    "katakana": "～オキ",
+    "romaji": "~oki",
+    "meanings": [
+      "after every ~"
+    ],
+    "gloss": "after every ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0528",
+    "level": "N4",
+    "kanji": "最初",
+    "hiragana": "さいしょ",
+    "katakana": "サイショ",
+    "romaji": "saisho",
+    "meanings": [
+      "beginning",
+      "first"
+    ],
+    "gloss": "beginning, first",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0529",
+    "level": "N4",
+    "kanji": "御～",
+    "hiragana": "ご～",
+    "katakana": "ゴ～",
+    "romaji": "go~",
+    "meanings": [
+      "honorable ~"
+    ],
+    "gloss": "honorable ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0530",
+    "level": "N4",
+    "kanji": "安心",
+    "hiragana": "あんしん",
+    "katakana": "アンシン",
+    "romaji": "anshin",
+    "meanings": [
+      "peace of mind",
+      "relief"
+    ],
+    "gloss": "peace of mind, relief",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0531",
+    "level": "N4",
+    "kanji": "直る",
+    "hiragana": "なおる",
+    "katakana": "ナオル",
+    "romaji": "naoru",
+    "meanings": [
+      "to be fixed"
+    ],
+    "gloss": "to be fixed",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0532",
+    "level": "N4",
+    "kanji": "集める",
+    "hiragana": "あつめる",
+    "katakana": "アツメル",
+    "romaji": "atsumeru",
+    "meanings": [
+      "to collect",
+      "to gather",
+      "to assemble"
+    ],
+    "gloss": "to collect, to gather (v.t.), to assemble",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0533",
+    "level": "N4",
+    "kanji": "直す",
+    "hiragana": "なおす",
+    "katakana": "ナオス",
+    "romaji": "naosu",
+    "meanings": [
+      "to correct",
+      "to fix"
+    ],
+    "gloss": "to correct (v.t.); to fix",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0534",
+    "level": "N4",
+    "kanji": "続く",
+    "hiragana": "つづく",
+    "katakana": "ツヅク",
+    "romaji": "tsuzuku",
+    "meanings": [
+      "to be continued"
+    ],
+    "gloss": "to be continued",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0535",
+    "level": "N4",
+    "kanji": "先輩",
+    "hiragana": "せんぱい",
+    "katakana": "センパイ",
+    "romaji": "senpai",
+    "meanings": [
+      "senior members of a group"
+    ],
+    "gloss": "senior members of a group",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0536",
+    "level": "N4",
+    "kanji": "約束",
+    "hiragana": "やくそく",
+    "katakana": "ヤクソク",
+    "romaji": "yakusoku",
+    "meanings": [
+      "arrangement",
+      "appointment",
+      "promise"
+    ],
+    "gloss": "arrangement, appointment, promise",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0537",
+    "level": "N4",
+    "kanji": "世話",
+    "hiragana": "せわする",
+    "katakana": "セワスル",
+    "romaji": "sewasuru",
+    "meanings": [
+      "looking after",
+      "to look after"
+    ],
+    "gloss": "looking after; to look after",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0538",
+    "level": "N4",
+    "kanji": "近所",
+    "hiragana": "きんじょ",
+    "katakana": "キンジョ",
+    "romaji": "kinjo",
+    "meanings": [
+      "neighborhood"
+    ],
+    "gloss": "neighborhood",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0539",
+    "level": "N4",
+    "kanji": "将来",
+    "hiragana": "しょうらい",
+    "katakana": "ショウライ",
+    "romaji": "shourai",
+    "meanings": [
+      "future",
+      "prospects"
+    ],
+    "gloss": "(in the) future; prospects",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0540",
+    "level": "N4",
+    "kanji": "億",
+    "hiragana": "おく",
+    "katakana": "オク",
+    "romaji": "oku",
+    "meanings": [
+      "hundred million"
+    ],
+    "gloss": "hundred million",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0541",
+    "level": "N4",
+    "kanji": "数学",
+    "hiragana": "すうがく",
+    "katakana": "スウガク",
+    "romaji": "suugaku",
+    "meanings": [
+      "mathematics"
+    ],
+    "gloss": "mathematics",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0542",
+    "level": "N4",
+    "kanji": "文化",
+    "hiragana": "ぶんか",
+    "katakana": "ブンカ",
+    "romaji": "bunka",
+    "meanings": [
+      "culture"
+    ],
+    "gloss": "culture",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0543",
+    "level": "N4",
+    "kanji": "払う",
+    "hiragana": "はらう",
+    "katakana": "ハラウ",
+    "romaji": "harau",
+    "meanings": [
+      "to pay"
+    ],
+    "gloss": "to pay",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0544",
+    "level": "N4",
+    "kanji": "習慣",
+    "hiragana": "しゅうかん",
+    "katakana": "シュウカン",
+    "romaji": "shuukan",
+    "meanings": [
+      "custom"
+    ],
+    "gloss": "custom (in reference to culture)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0545",
+    "level": "N4",
+    "kanji": "焼ける",
+    "hiragana": "やける",
+    "katakana": "ヤケル",
+    "romaji": "yakeru",
+    "meanings": [
+      "to burn",
+      "to be roasted"
+    ],
+    "gloss": "to burn, to be roasted",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0546",
+    "level": "N4",
+    "kanji": "君",
+    "hiragana": "きみ",
+    "katakana": "キミ",
+    "romaji": "kimi",
+    "meanings": [
+      "you"
+    ],
+    "gloss": "you (informal for men)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0547",
+    "level": "N4",
+    "kanji": "冷える",
+    "hiragana": "ひえる",
+    "katakana": "ヒエル",
+    "romaji": "hieru",
+    "meanings": [
+      "to grow cold",
+      "to cool down"
+    ],
+    "gloss": "to grow cold, to cool down",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0548",
+    "level": "N4",
+    "kanji": "点く",
+    "hiragana": "つく",
+    "katakana": "ツク",
+    "romaji": "tsuku",
+    "meanings": [
+      "to be started",
+      "to be switched on"
+    ],
+    "gloss": "to be started, to be switched on",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0549",
+    "level": "N4",
+    "kanji": "この間",
+    "hiragana": "このあいだ",
+    "katakana": "コノアイダ",
+    "romaji": "konoaida",
+    "meanings": [
+      "the other day",
+      "recently"
+    ],
+    "gloss": "the other day, recently",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0550",
+    "level": "N4",
+    "kanji": "かっこう",
+    "hiragana": "かっこう",
+    "katakana": "カッコウ",
+    "romaji": "kakkou",
+    "meanings": [
+      "appearance",
+      "manner",
+      "shape",
+      "form",
+      "posture"
+    ],
+    "gloss": "appearance, manner, shape, form, posture",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0551",
+    "level": "N4",
+    "kanji": "かまう",
+    "hiragana": "",
+    "katakana": "",
+    "romaji": "",
+    "meanings": [
+      "to mind",
+      "to care about",
+      "to be concerned about"
+    ],
+    "gloss": "to mind, to care about, to be concerned about",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0552",
+    "level": "N4",
+    "kanji": "続ける",
+    "hiragana": "つづける",
+    "katakana": "ツヅケル",
+    "romaji": "tsuzukeru",
+    "meanings": [
+      "to continue",
+      "to keep up"
+    ],
+    "gloss": "to continue, to keep up",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0553",
+    "level": "N4",
+    "kanji": "落す",
+    "hiragana": "おとす",
+    "katakana": "オトス",
+    "romaji": "otosu",
+    "meanings": [
+      "to drop",
+      "to lose"
+    ],
+    "gloss": "to drop, to lose",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0554",
+    "level": "N4",
+    "kanji": "明日",
+    "hiragana": "あす",
+    "katakana": "アス",
+    "romaji": "asu",
+    "meanings": [
+      "tomorrow"
+    ],
+    "gloss": "tomorrow",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0555",
+    "level": "N4",
+    "kanji": "出発",
+    "hiragana": "しゅっぱつする",
+    "katakana": "シュッパツスル",
+    "romaji": "shuppatsusuru",
+    "meanings": [
+      "departure"
+    ],
+    "gloss": "departure",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0556",
+    "level": "N4",
+    "kanji": "拝見",
+    "hiragana": "はいけんする",
+    "katakana": "ハイケンスル",
+    "romaji": "haikensuru",
+    "meanings": [
+      "seeing",
+      "look at"
+    ],
+    "gloss": "(humble) (polite) seeing, look at",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0557",
+    "level": "N4",
+    "kanji": "割れる",
+    "hiragana": "われる",
+    "katakana": "ワレル",
+    "romaji": "wareru",
+    "meanings": [
+      "to break"
+    ],
+    "gloss": "to break",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0558",
+    "level": "N4",
+    "kanji": "背中",
+    "hiragana": "せなか",
+    "katakana": "セナカ",
+    "romaji": "senaka",
+    "meanings": [
+      "back"
+    ],
+    "gloss": "back (of body)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0559",
+    "level": "N4",
+    "kanji": "新聞社",
+    "hiragana": "しんぶんしゃ",
+    "katakana": "シンブンシャ",
+    "romaji": "shinbunsha",
+    "meanings": [
+      "newspaper company"
+    ],
+    "gloss": "newspaper company",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0560",
+    "level": "N4",
+    "kanji": "いじめる",
+    "hiragana": "いじめる",
+    "katakana": "イジメル",
+    "romaji": "ijimeru",
+    "meanings": [
+      "to bully",
+      "to torment"
+    ],
+    "gloss": "to bully, to torment",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0561",
+    "level": "N4",
+    "kanji": "回る、回す",
+    "hiragana": "まわる、まわす",
+    "katakana": "マワル、マワス",
+    "romaji": "mawaru,mawasu",
+    "meanings": [
+      "to go around",
+      "to revolve"
+    ],
+    "gloss": "to go around, to revolve",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0562",
+    "level": "N4",
+    "kanji": "～君",
+    "hiragana": "～くん",
+    "katakana": "～クン",
+    "romaji": "~kun",
+    "meanings": [
+      "Mr.  ~",
+      "master ~"
+    ],
+    "gloss": "Mr. (junior) ~, master ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0563",
+    "level": "N4",
+    "kanji": "おっしゃる",
+    "hiragana": "おっしゃる",
+    "katakana": "オッシャル",
+    "romaji": "ossharu",
+    "meanings": [
+      "-- honorific expression for いう --"
+    ],
+    "gloss": "-- honorific expression for いう --",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0564",
+    "level": "N4",
+    "kanji": "眠い",
+    "hiragana": "ねむい",
+    "katakana": "ネムイ",
+    "romaji": "nemui",
+    "meanings": [
+      "sleepy",
+      "drowsy"
+    ],
+    "gloss": "sleepy, drowsy",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0565",
+    "level": "N4",
+    "kanji": "濡れる",
+    "hiragana": "ぬれる",
+    "katakana": "ヌレル",
+    "romaji": "nureru",
+    "meanings": [
+      "to get wet"
+    ],
+    "gloss": "to get wet",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0566",
+    "level": "N4",
+    "kanji": "倒れる",
+    "hiragana": "たおれる",
+    "katakana": "タオレル",
+    "romaji": "taoreru",
+    "meanings": [
+      "to collapse",
+      "to break down"
+    ],
+    "gloss": "to collapse, to break down",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0567",
+    "level": "N4",
+    "kanji": "スーパー (マーケット)",
+    "hiragana": "すーぱー (まーけっと)",
+    "katakana": "スーパー (マーケット)",
+    "romaji": "suupaa (maaketto)",
+    "meanings": [
+      "supermarket"
+    ],
+    "gloss": "supermarket",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0568",
+    "level": "N4",
+    "kanji": "アクセサリー",
+    "hiragana": "あくせさりー",
+    "katakana": "アクセサリー",
+    "romaji": "akusesarii",
+    "meanings": [
+      "accessory"
+    ],
+    "gloss": "accessory",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0569",
+    "level": "N4",
+    "kanji": "考える",
+    "hiragana": "かんがえる",
+    "katakana": "カンガエル",
+    "romaji": "kangaeru",
+    "meanings": [
+      "to think",
+      "to consider"
+    ],
+    "gloss": "to think (about); to consider",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0570",
+    "level": "N4",
+    "kanji": "向かう",
+    "hiragana": "むかう",
+    "katakana": "ムカウ",
+    "romaji": "mukau",
+    "meanings": [
+      "to face",
+      "to go towards"
+    ],
+    "gloss": "to face, to go towards",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0571",
+    "level": "N4",
+    "kanji": "自由",
+    "hiragana": "じゆう",
+    "katakana": "ジユウ",
+    "romaji": "jiyuu",
+    "meanings": [
+      "freedom"
+    ],
+    "gloss": "freedom",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0572",
+    "level": "N4",
+    "kanji": "仕方",
+    "hiragana": "しかた",
+    "katakana": "シカタ",
+    "romaji": "shikata",
+    "meanings": [
+      "way"
+    ],
+    "gloss": "way (of doing something)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0573",
+    "level": "N4",
+    "kanji": "首",
+    "hiragana": "くび",
+    "katakana": "クビ",
+    "romaji": "kubi",
+    "meanings": [
+      "neck"
+    ],
+    "gloss": "neck",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0574",
+    "level": "N4",
+    "kanji": "程",
+    "hiragana": "ほど",
+    "katakana": "ホド",
+    "romaji": "hodo",
+    "meanings": [
+      "degree",
+      "extent"
+    ],
+    "gloss": "degree, extent",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0575",
+    "level": "N4",
+    "kanji": "代わり",
+    "hiragana": "かわり",
+    "katakana": "カワリ",
+    "romaji": "kawari",
+    "meanings": [
+      "substitute",
+      "replacement"
+    ],
+    "gloss": "substitute, replacement",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0576",
+    "level": "N4",
+    "kanji": "失敗",
+    "hiragana": "しっぱい",
+    "katakana": "シッパイ",
+    "romaji": "shippai",
+    "meanings": [
+      "failure",
+      "mistake"
+    ],
+    "gloss": "failure, mistake",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0577",
+    "level": "N4",
+    "kanji": "工業",
+    "hiragana": "こうぎょう",
+    "katakana": "コウギョウ",
+    "romaji": "kougyou",
+    "meanings": [
+      "industry"
+    ],
+    "gloss": "(manufacturing) industry",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0578",
+    "level": "N4",
+    "kanji": "移る",
+    "hiragana": "うつる",
+    "katakana": "ウツル",
+    "romaji": "utsuru",
+    "meanings": [
+      "to move",
+      "to transfer",
+      "to shift"
+    ],
+    "gloss": "to move (from a house); to transfer (from a department); to shift",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0579",
+    "level": "N4",
+    "kanji": "スーツケース",
+    "hiragana": "すーつけーす",
+    "katakana": "スーツケース",
+    "romaji": "suutsukeesu",
+    "meanings": [
+      "suitcase"
+    ],
+    "gloss": "suitcase",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0580",
+    "level": "N4",
+    "kanji": "ひげ",
+    "hiragana": "ひげ",
+    "katakana": "ヒゲ",
+    "romaji": "hige",
+    "meanings": [
+      "beard"
+    ],
+    "gloss": "beard",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0581",
+    "level": "N4",
+    "kanji": "研究室",
+    "hiragana": "けんきゅうしつ",
+    "katakana": "ケンキュウシツ",
+    "romaji": "kenkyuushitsu",
+    "meanings": [
+      "the professor's office",
+      "laboratory"
+    ],
+    "gloss": "the professor's office; laboratory",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0582",
+    "level": "N4",
+    "kanji": "工場",
+    "hiragana": "こうじょう",
+    "katakana": "コウジョウ",
+    "romaji": "koujou",
+    "meanings": [
+      "factory"
+    ],
+    "gloss": "factory",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0583",
+    "level": "N4",
+    "kanji": "紹介",
+    "hiragana": "しょうかい",
+    "katakana": "ショウカイ",
+    "romaji": "shoukai",
+    "meanings": [
+      "an introduction"
+    ],
+    "gloss": "an introduction",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0584",
+    "level": "N4",
+    "kanji": "けれど; けれども",
+    "hiragana": "けれど; けれども",
+    "katakana": "ケレド; ケレドモ",
+    "romaji": "keredo; keredomo",
+    "meanings": [
+      "but",
+      "although"
+    ],
+    "gloss": "but, although",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0585",
+    "level": "N4",
+    "kanji": "舟",
+    "hiragana": "ふね",
+    "katakana": "フネ",
+    "romaji": "fune",
+    "meanings": [
+      "ship",
+      "boat"
+    ],
+    "gloss": "ship, boat",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0586",
+    "level": "N4",
+    "kanji": "動く",
+    "hiragana": "うごく",
+    "katakana": "ウゴク",
+    "romaji": "ugoku",
+    "meanings": [
+      "to move"
+    ],
+    "gloss": "to move",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0587",
+    "level": "N4",
+    "kanji": "～(に) ついて",
+    "hiragana": "～(に) ついて",
+    "katakana": "～(ニ) ツイテ",
+    "romaji": "~(ni) tsuite",
+    "meanings": [
+      "about",
+      "concerning"
+    ],
+    "gloss": "about, concerning",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0588",
+    "level": "N4",
+    "kanji": "コンサート",
+    "hiragana": "こんさーと",
+    "katakana": "コンサート",
+    "romaji": "konsaato",
+    "meanings": [
+      "concert"
+    ],
+    "gloss": "concert",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0589",
+    "level": "N4",
+    "kanji": "虫",
+    "hiragana": "むし",
+    "katakana": "ムシ",
+    "romaji": "mushi",
+    "meanings": [
+      "insect"
+    ],
+    "gloss": "insect",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0590",
+    "level": "N4",
+    "kanji": "優しい",
+    "hiragana": "やさしい",
+    "katakana": "ヤサシイ",
+    "romaji": "yasashii",
+    "meanings": [
+      "kind",
+      "gentle",
+      "easy"
+    ],
+    "gloss": "kind (person), gentle (person), easy (problem)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0591",
+    "level": "N4",
+    "kanji": "コンピュータ; コンピューター",
+    "hiragana": "こんぴゅーた; こんぴゅーたー",
+    "katakana": "コンピュータ; コンピューター",
+    "romaji": "konpyuuta; konpyuutaa",
+    "meanings": [
+      "computer"
+    ],
+    "gloss": "computer",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0592",
+    "level": "N4",
+    "kanji": "植える",
+    "hiragana": "うえる",
+    "katakana": "ウエル",
+    "romaji": "ueru",
+    "meanings": [
+      "to plant"
+    ],
+    "gloss": "to plant",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0593",
+    "level": "N4",
+    "kanji": "両方",
+    "hiragana": "りょうほう",
+    "katakana": "リョウホウ",
+    "romaji": "ryouhou",
+    "meanings": [
+      "both sides",
+      "both parties"
+    ],
+    "gloss": "both sides, both parties",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0594",
+    "level": "N4",
+    "kanji": "汚れる",
+    "hiragana": "よごれる",
+    "katakana": "ヨゴレル",
+    "romaji": "yogoreru",
+    "meanings": [
+      "to become dirty"
+    ],
+    "gloss": "to become dirty",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0595",
+    "level": "N4",
+    "kanji": "水泳",
+    "hiragana": "すいえい",
+    "katakana": "スイエイ",
+    "romaji": "suiei",
+    "meanings": [
+      "swimming"
+    ],
+    "gloss": "swimming",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0596",
+    "level": "N4",
+    "kanji": "経験",
+    "hiragana": "けいけんする",
+    "katakana": "ケイケンスル",
+    "romaji": "keikensuru",
+    "meanings": [
+      "experience"
+    ],
+    "gloss": "experience",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0597",
+    "level": "N4",
+    "kanji": "勝つ",
+    "hiragana": "かつ",
+    "katakana": "カツ",
+    "romaji": "katsu",
+    "meanings": [
+      "to win"
+    ],
+    "gloss": "to win",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0598",
+    "level": "N4",
+    "kanji": "砂",
+    "hiragana": "すな",
+    "katakana": "スナ",
+    "romaji": "suna",
+    "meanings": [
+      "sand"
+    ],
+    "gloss": "sand",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0599",
+    "level": "N4",
+    "kanji": "警察",
+    "hiragana": "けいさつ",
+    "katakana": "ケイサツ",
+    "romaji": "keisatsu",
+    "meanings": [
+      "police",
+      "police station"
+    ],
+    "gloss": "police; police station",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0600",
+    "level": "N4",
+    "kanji": "取り替える",
+    "hiragana": "とりかえる",
+    "katakana": "トリカエル",
+    "romaji": "torikaeru",
+    "meanings": [
+      "to exchange",
+      "to replace"
+    ],
+    "gloss": "to exchange, to replace",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0601",
+    "level": "N4",
+    "kanji": "急ぐ",
+    "hiragana": "いそぐ",
+    "katakana": "イソグ",
+    "romaji": "isogu",
+    "meanings": [
+      "to hurry",
+      "to be in a hurry",
+      "to rush"
+    ],
+    "gloss": "to hurry, to be in a hurry, to rush",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0602",
+    "level": "N4",
+    "kanji": "簡単",
+    "hiragana": "かんたん",
+    "katakana": "カンタン",
+    "romaji": "kantan",
+    "meanings": [
+      "simple"
+    ],
+    "gloss": "simple",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0603",
+    "level": "N4",
+    "kanji": "参る",
+    "hiragana": "まいる",
+    "katakana": "マイル",
+    "romaji": "mairu",
+    "meanings": [
+      "humble expression for 行く and 来る"
+    ],
+    "gloss": "humble expression for 行く and 来る",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0604",
+    "level": "N4",
+    "kanji": "全然",
+    "hiragana": "ぜんぜん",
+    "katakana": "ゼンゼン",
+    "romaji": "zenzen",
+    "meanings": [
+      "not at all",
+      "wholly",
+      "entirely"
+    ],
+    "gloss": "not at all; wholly, entirely",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0605",
+    "level": "N4",
+    "kanji": "特別",
+    "hiragana": "とくべつ",
+    "katakana": "トクベツ",
+    "romaji": "tokubetsu",
+    "meanings": [
+      "special"
+    ],
+    "gloss": "special",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0606",
+    "level": "N4",
+    "kanji": "復習",
+    "hiragana": "ふくしゅう",
+    "katakana": "フクシュウ",
+    "romaji": "fukushuu",
+    "meanings": [
+      "review",
+      "revision"
+    ],
+    "gloss": "review (of lessons), revision",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0607",
+    "level": "N4",
+    "kanji": "間に合う",
+    "hiragana": "まにあう",
+    "katakana": "マニアウ",
+    "romaji": "maniau",
+    "meanings": [
+      "to be in time for"
+    ],
+    "gloss": "to be in time for",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0608",
+    "level": "N4",
+    "kanji": "役に立つ",
+    "hiragana": "やくにたつ",
+    "katakana": "ヤクニタツ",
+    "romaji": "yakunitatsu",
+    "meanings": [
+      "to be helpful",
+      "to be useful"
+    ],
+    "gloss": "to be helpful, to be useful",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0609",
+    "level": "N4",
+    "kanji": "もうすぐ",
+    "hiragana": "もうすぐ",
+    "katakana": "モウスグ",
+    "romaji": "mousugu",
+    "meanings": [
+      "very soon",
+      "in a few moments",
+      "days"
+    ],
+    "gloss": "very soon; in a few moments; days",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0610",
+    "level": "N4",
+    "kanji": "真中",
+    "hiragana": "まんなか",
+    "katakana": "マンナカ",
+    "romaji": "mannaka",
+    "meanings": [
+      "middle",
+      "center"
+    ],
+    "gloss": "middle, center",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0611",
+    "level": "N4",
+    "kanji": "戻る",
+    "hiragana": "もどる",
+    "katakana": "モドル",
+    "romaji": "modoru",
+    "meanings": [
+      "to return",
+      "to come back"
+    ],
+    "gloss": "to return (v.i.); to come back",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0612",
+    "level": "N4",
+    "kanji": "研究",
+    "hiragana": "けんきゅう",
+    "katakana": "ケンキュウ",
+    "romaji": "kenkyuu",
+    "meanings": [
+      "study",
+      "research",
+      "investigation"
+    ],
+    "gloss": "study, research, investigation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0613",
+    "level": "N4",
+    "kanji": "ケーキ",
+    "hiragana": "けーき",
+    "katakana": "ケーキ",
+    "romaji": "keeki",
+    "meanings": [
+      "cake"
+    ],
+    "gloss": "cake",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0614",
+    "level": "N4",
+    "kanji": "草",
+    "hiragana": "くさ",
+    "katakana": "クサ",
+    "romaji": "kusa",
+    "meanings": [
+      "grass"
+    ],
+    "gloss": "grass",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0615",
+    "level": "N4",
+    "kanji": "込む",
+    "hiragana": "こむ",
+    "katakana": "コム",
+    "romaji": "komu",
+    "meanings": [
+      "to be crowded"
+    ],
+    "gloss": "to be crowded",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0616",
+    "level": "N4",
+    "kanji": "この頃",
+    "hiragana": "このごろ",
+    "katakana": "コノゴロ",
+    "romaji": "konogoro",
+    "meanings": [
+      "these days",
+      "nowadays"
+    ],
+    "gloss": "these days, nowadays",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0617",
+    "level": "N4",
+    "kanji": "訪ねる",
+    "hiragana": "たずねる",
+    "katakana": "タズネル",
+    "romaji": "tazuneru",
+    "meanings": [
+      "to visit"
+    ],
+    "gloss": "to visit",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0618",
+    "level": "N4",
+    "kanji": "下げる",
+    "hiragana": "さげる",
+    "katakana": "サゲル",
+    "romaji": "sageru",
+    "meanings": [
+      "to lower",
+      "to hang"
+    ],
+    "gloss": "to lower (v.t.); to hang",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0619",
+    "level": "N4",
+    "kanji": "花見",
+    "hiragana": "はなみ",
+    "katakana": "ハナミ",
+    "romaji": "hanami",
+    "meanings": [
+      "cherry-blossom viewing"
+    ],
+    "gloss": "cherry-blossom viewing",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0620",
+    "level": "N4",
+    "kanji": "途中",
+    "hiragana": "とちゅう",
+    "katakana": "トチュウ",
+    "romaji": "tochuu",
+    "meanings": [
+      "on the way",
+      "midway"
+    ],
+    "gloss": "on the way, midway",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0621",
+    "level": "N4",
+    "kanji": "入院",
+    "hiragana": "にゅういんする",
+    "katakana": "ニュウインスル",
+    "romaji": "nyuuinsuru",
+    "meanings": [
+      "hospitalization"
+    ],
+    "gloss": "hospitalization",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0622",
+    "level": "N4",
+    "kanji": "乗り換える",
+    "hiragana": "のりかえる",
+    "katakana": "ノリカエル",
+    "romaji": "norikaeru",
+    "meanings": [
+      "to transfer",
+      "to change"
+    ],
+    "gloss": "to transfer (trains), to change (bus, train, etc.)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0623",
+    "level": "N4",
+    "kanji": "別れる",
+    "hiragana": "わかれる",
+    "katakana": "ワカレル",
+    "romaji": "wakareru",
+    "meanings": [
+      "to part from",
+      "to separate"
+    ],
+    "gloss": "to part from, to separate",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0624",
+    "level": "N4",
+    "kanji": "～町",
+    "hiragana": "～ちょう",
+    "katakana": "～チョウ",
+    "romaji": "~chou",
+    "meanings": [
+      "the town of ~"
+    ],
+    "gloss": "the town of ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0625",
+    "level": "N4",
+    "kanji": "安全",
+    "hiragana": "あんぜん",
+    "katakana": "アンゼン",
+    "romaji": "anzen",
+    "meanings": [
+      "safety",
+      "security"
+    ],
+    "gloss": "safety, security",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0626",
+    "level": "N4",
+    "kanji": "看護婦",
+    "hiragana": "かんごふ",
+    "katakana": "カンゴフ",
+    "romaji": "kangofu",
+    "meanings": [
+      "nurse"
+    ],
+    "gloss": "(female) nurse",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0627",
+    "level": "N4",
+    "kanji": "見物",
+    "hiragana": "けんぶつ",
+    "katakana": "ケンブツ",
+    "romaji": "kenbutsu",
+    "meanings": [
+      "sightseeing"
+    ],
+    "gloss": "sightseeing",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0628",
+    "level": "N4",
+    "kanji": "相談",
+    "hiragana": "そうだんする",
+    "katakana": "ソウダンスル",
+    "romaji": "soudansuru",
+    "meanings": [
+      "consultation"
+    ],
+    "gloss": "consultation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0629",
+    "level": "N4",
+    "kanji": "ガソリンスタンド",
+    "hiragana": "がそりんすたんど",
+    "katakana": "ガソリンスタンド",
+    "romaji": "gasorinsutando",
+    "meanings": [
+      "gas station",
+      "service station"
+    ],
+    "gloss": "gas station, service station",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0630",
+    "level": "N4",
+    "kanji": "テニス",
+    "hiragana": "てにす",
+    "katakana": "テニス",
+    "romaji": "tenisu",
+    "meanings": [
+      "tennis"
+    ],
+    "gloss": "tennis",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0631",
+    "level": "N4",
+    "kanji": "眠る",
+    "hiragana": "ねむる",
+    "katakana": "ネムル",
+    "romaji": "nemuru",
+    "meanings": [
+      "to sleep"
+    ],
+    "gloss": "to sleep",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0632",
+    "level": "N4",
+    "kanji": "上がる",
+    "hiragana": "あがる",
+    "katakana": "アガル",
+    "romaji": "agaru",
+    "meanings": [
+      "to rise",
+      "to go up"
+    ],
+    "gloss": "to rise, to go up",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0633",
+    "level": "N4",
+    "kanji": "翻訳",
+    "hiragana": "ほんやく",
+    "katakana": "ホンヤク",
+    "romaji": "honyaku",
+    "meanings": [
+      "translation"
+    ],
+    "gloss": "translation",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0634",
+    "level": "N4",
+    "kanji": "食事",
+    "hiragana": "しょくじする",
+    "katakana": "ショクジスル",
+    "romaji": "shokujisuru",
+    "meanings": [
+      "meal"
+    ],
+    "gloss": "meal",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0635",
+    "level": "N4",
+    "kanji": "おかげ",
+    "hiragana": "おいん",
+    "katakana": "オイン",
+    "romaji": "oin",
+    "meanings": [
+      "thanks or owing to"
+    ],
+    "gloss": "thanks or owing to",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0636",
+    "level": "N4",
+    "kanji": "娘",
+    "hiragana": "むすめ",
+    "katakana": "ムスメ",
+    "romaji": "musume",
+    "meanings": [
+      "daughter"
+    ],
+    "gloss": "daughter (humble)",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0637",
+    "level": "N4",
+    "kanji": "湯",
+    "hiragana": "ゆ",
+    "katakana": "ユ",
+    "romaji": "yu",
+    "meanings": [
+      "hot water"
+    ],
+    "gloss": "hot water",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0638",
+    "level": "N4",
+    "kanji": "競争",
+    "hiragana": "きょうそう",
+    "katakana": "キョウソウ",
+    "romaji": "kyousou",
+    "meanings": [
+      "competition",
+      "contest"
+    ],
+    "gloss": "competition, contest",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0639",
+    "level": "N4",
+    "kanji": "会議",
+    "hiragana": "かいぎ",
+    "katakana": "カイギ",
+    "romaji": "kaigi",
+    "meanings": [
+      "business meeting",
+      "conference"
+    ],
+    "gloss": "business meeting; conference",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0640",
+    "level": "N4",
+    "kanji": "湖",
+    "hiragana": "みずうみ",
+    "katakana": "ミズウミ",
+    "romaji": "mizuumi",
+    "meanings": [
+      "lake"
+    ],
+    "gloss": "lake",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0641",
+    "level": "N4",
+    "kanji": "集まる",
+    "hiragana": "あつまる",
+    "katakana": "アツマル",
+    "romaji": "atsumaru",
+    "meanings": [
+      "to gather",
+      "to collect"
+    ],
+    "gloss": "to gather (v.i.), to collect",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0642",
+    "level": "N4",
+    "kanji": "～にくい",
+    "hiragana": "～にくい",
+    "katakana": "～ニクイ",
+    "romaji": "~nikui",
+    "meanings": [
+      "difficult to do ~"
+    ],
+    "gloss": "difficult to do ~",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0643",
+    "level": "N4",
+    "kanji": "生活",
+    "hiragana": "せいかつする",
+    "katakana": "セイカツスル",
+    "romaji": "seikatsusuru",
+    "meanings": [
+      "living",
+      "life",
+      "to live"
+    ],
+    "gloss": "living, life; to live",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0644",
+    "level": "N4",
+    "kanji": "糸",
+    "hiragana": "いと",
+    "katakana": "イト",
+    "romaji": "ito",
+    "meanings": [
+      "thread"
+    ],
+    "gloss": "thread",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0645",
+    "level": "N4",
+    "kanji": "関係",
+    "hiragana": "かんけい",
+    "katakana": "カンケイ",
+    "romaji": "kankei",
+    "meanings": [
+      "relation",
+      "connection"
+    ],
+    "gloss": "relation(ship), connection",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0646",
+    "level": "N4",
+    "kanji": "ピアノ",
+    "hiragana": "ぴあの",
+    "katakana": "ピアノ",
+    "romaji": "piano",
+    "meanings": [
+      "piano"
+    ],
+    "gloss": "piano",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0647",
+    "level": "N4",
+    "kanji": "～目",
+    "hiragana": "～め",
+    "katakana": "～メ",
+    "romaji": "~me",
+    "meanings": [
+      "number ~ sequence",
+      "~nd",
+      "~th"
+    ],
+    "gloss": "number ~ sequence, ~nd; ~th",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0648",
+    "level": "N4",
+    "kanji": "番組",
+    "hiragana": "ばんぐみ",
+    "katakana": "バングミ",
+    "romaji": "bangumi",
+    "meanings": [
+      "broadcast program"
+    ],
+    "gloss": "broadcast program",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0649",
+    "level": "N4",
+    "kanji": "急",
+    "hiragana": "きゅう",
+    "katakana": "キュウ",
+    "romaji": "kyuu",
+    "meanings": [
+      "urgent",
+      "sudden",
+      "steep"
+    ],
+    "gloss": "urgent, sudden; steep",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0650",
+    "level": "N4",
+    "kanji": "棚",
+    "hiragana": "たな",
+    "katakana": "タナ",
+    "romaji": "tana",
+    "meanings": [
+      "shelves",
+      "rack"
+    ],
+    "gloss": "shelves, rack",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0651",
+    "level": "N4",
+    "kanji": "木綿",
+    "hiragana": "もめん",
+    "katakana": "モメン",
+    "romaji": "momen",
+    "meanings": [
+      "cotton"
+    ],
+    "gloss": "cotton",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0652",
+    "level": "N4",
+    "kanji": "輸出",
+    "hiragana": "ゆしゅつする",
+    "katakana": "ユシュツスル",
+    "romaji": "yushutsusuru",
+    "meanings": [
+      "export"
+    ],
+    "gloss": "export",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0653",
+    "level": "N4",
+    "kanji": "タイプ",
+    "hiragana": "たいぷ",
+    "katakana": "タイプ",
+    "romaji": "taipu",
+    "meanings": [
+      "type",
+      "style"
+    ],
+    "gloss": "type, style",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0654",
+    "level": "N4",
+    "kanji": "すり",
+    "hiragana": "すり",
+    "katakana": "スリ",
+    "romaji": "suri",
+    "meanings": [
+      "pickpocket"
+    ],
+    "gloss": "pickpocket",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0655",
+    "level": "N4",
+    "kanji": "うれしい",
+    "hiragana": "うれしい",
+    "katakana": "ウレシイ",
+    "romaji": "ureshii",
+    "meanings": [
+      "to be happy",
+      "to be glad"
+    ],
+    "gloss": "to be happy; to be glad",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0656",
+    "level": "N4",
+    "kanji": "アルコール",
+    "hiragana": "あるこーる",
+    "katakana": "アルコール",
+    "romaji": "arukooru",
+    "meanings": [
+      "alcohol"
+    ],
+    "gloss": "alcohol",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0657",
+    "level": "N4",
+    "kanji": "ソフト",
+    "hiragana": "そふと",
+    "katakana": "ソフト",
+    "romaji": "sofuto",
+    "meanings": [
+      "soft",
+      "soft hat",
+      "software"
+    ],
+    "gloss": "soft; soft hat; software",
+    "is_loanword": true
+  },
+  {
+    "id": "n4-0658",
+    "level": "N4",
+    "kanji": "神社",
+    "hiragana": "じんじゃ",
+    "katakana": "ジンジャ",
+    "romaji": "jinja",
+    "meanings": [
+      "Shinto shrine"
+    ],
+    "gloss": "Shinto shrine",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0659",
+    "level": "N4",
+    "kanji": "大分",
+    "hiragana": "だいぶ",
+    "katakana": "ダイブ",
+    "romaji": "daibu",
+    "meanings": [
+      "fairly well",
+      "to a large extent",
+      "considerably",
+      "pretty much"
+    ],
+    "gloss": "fairly well, to a large extent, considerably, pretty much",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0660",
+    "level": "N4",
+    "kanji": "楽しみ",
+    "hiragana": "たのしみ",
+    "katakana": "タノシミ",
+    "romaji": "tanoshimi",
+    "meanings": [
+      "pleasure",
+      "joy"
+    ],
+    "gloss": "pleasure, joy",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0661",
+    "level": "N4",
+    "kanji": "趣味",
+    "hiragana": "しゅみ",
+    "katakana": "シュミ",
+    "romaji": "shumi",
+    "meanings": [
+      "hobby",
+      "pastime"
+    ],
+    "gloss": "hobby; pastime",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0662",
+    "level": "N4",
+    "kanji": "電報",
+    "hiragana": "でんぽう",
+    "katakana": "デンポウ",
+    "romaji": "denpou",
+    "meanings": [
+      "telegram"
+    ],
+    "gloss": "telegram",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0663",
+    "level": "N4",
+    "kanji": "家内",
+    "hiragana": "かない",
+    "katakana": "カナイ",
+    "romaji": "kanai",
+    "meanings": [
+      "wife"
+    ],
+    "gloss": "(one's own) wife",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0664",
+    "level": "N4",
+    "kanji": "指",
+    "hiragana": "ゆび",
+    "katakana": "ユビ",
+    "romaji": "yubi",
+    "meanings": [
+      "finger"
+    ],
+    "gloss": "finger",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0665",
+    "level": "N4",
+    "kanji": "これから",
+    "hiragana": "これから",
+    "katakana": "コレカラ",
+    "romaji": "korekara",
+    "meanings": [
+      "from now on",
+      "after this"
+    ],
+    "gloss": "from now on, after this",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0666",
+    "level": "N4",
+    "kanji": "たまに",
+    "hiragana": "たまに",
+    "katakana": "タマニ",
+    "romaji": "tamani",
+    "meanings": [
+      "occasionally"
+    ],
+    "gloss": "occasionally",
+    "is_loanword": false
+  },
+  {
+    "id": "n4-0667",
+    "level": "N4",
+    "kanji": "社会",
+    "hiragana": "しゃかい",
+    "katakana": "シャカイ",
+    "romaji": "shakai",
+    "meanings": [
+      "society"
+    ],
+    "gloss": "society",
+    "is_loanword": false
+  }
+]
